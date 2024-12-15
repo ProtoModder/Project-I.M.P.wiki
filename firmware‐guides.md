@@ -13,7 +13,7 @@ This page provides detailed instructions for setting up, configuring, and optimi
    - Ensure connectivity with the SKR Pico via UART.
 
 2. 🔌 **Flash the SKR Pico**:
-   - Download the precompiled firmware binary from the [Klipper repository](https://github.com/Klipper3d/klipper).
+   - Download the precompiled firmware binary from the [Klipper repository](https://github.com/bigtreetech/SKR-Pico/blob/master/Klipper/README.md).
    - Flash the firmware to the SKR Pico using a USB connection.
 
 3. 🛠️ **Edit `printer.cfg`**:
