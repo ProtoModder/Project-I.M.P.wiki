@@ -41,7 +41,7 @@ This page outlines the tasks and goals that are currently in progress or planned
     - Explore additional features for Klipper and Marlin firmware to unlock untapped potential.  
 
 - [ ] **Custom Adapter Boards**  
-    - Refine and share designs for SKR Pico and Pi Zero 2 adapters.  
+    - Refine and share designs for more boards eg.(SKR Mini E3) 
 
 ---
 
