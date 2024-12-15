@@ -14,7 +14,6 @@ Welcome to the **Project: Imp** Wiki! 🎉 This is your one-stop resource for un
 ## 🔧 **Technical Guides**
 - [🛠️ Hardware Modifications](#hardware-modifications)
 - [⚙️ Firmware Guides](#firmware-guides)
-- [🔌 Pi Zero 2 and SKR Pico Setup](#pi-zero-2-and-skr-pico-setup)
 
 ---
 
