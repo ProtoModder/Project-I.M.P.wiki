@@ -12,6 +12,7 @@ Welcome to the **Project: Imp** Wiki! 🎉 This is your one-stop resource for un
 ---
 
 ## 🔧 **Technical Guides**
+- [⚙️ Specs pulled from EEPROM](https://github.com/ProtoModder/Project-Imp/wiki/eeprom%E2%80%90and%E2%80%90klipper%E2%80%90settings)
 - [📐 Stock Slicer Settings](https://github.com/ProtoModder/Project-Imp/wiki/stock%E2%80%90slicer%E2%80%90settings)
 - [🛠️ Hardware Modifications](https://github.com/ProtoModder/Project-Imp/wiki/hardware%E2%80%90modifications)
 - [⚙️ Firmware Guides](https://github.com/ProtoModder/Project-Imp/wiki/firmware%E2%80%90guides)
