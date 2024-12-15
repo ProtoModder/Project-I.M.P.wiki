@@ -5,21 +5,21 @@ Welcome to the **Project: Imp** Wiki! 🎉 This is your one-stop resource for un
 ---
 
 ## 🚀 **Getting Started**
-- [📘 Introduction]((https://github.com/ProtoModder/Project-Imp/wiki/introduction)
-- [✅ Completed Tasks]((https://github.com/ProtoModder/Project-Imp/wiki/completed-task)
-- [📝 To-Do List]((https://github.com/ProtoModder/Project-Imp/wiki/to-do-list)
+- [📘 Introduction](https://github.com/ProtoModder/Project-Imp/wiki/introduction)
+- [✅ Completed Tasks](https://github.com/ProtoModder/Project-Imp/wiki/completed-task)
+- [📝 To-Do List](https://github.com/ProtoModder/Project-Imp/wiki/to-do-list)
 
 ---
 
 ## 🔧 **Technical Guides**
 - [📐 Stock Slicer Settings](https://github.com/ProtoModder/Project-Imp/wiki/stock%E2%80%90slicer%E2%80%90settings)
-- [🛠️ Hardware Modifications]((https://github.com/ProtoModder/Project-Imp/wiki/hardware-modifications)
-- [⚙️ Firmware Guides]((https://github.com/ProtoModder/Project-Imp/wiki/firmware-guides)
+- [🛠️ Hardware Modifications](https://github.com/ProtoModder/Project-Imp/wiki/hardware-modifications)
+- [⚙️ Firmware Guides](https://github.com/ProtoModder/Project-Imp/wiki/firmware-guides)
 
 ---
 
 ## 📂 **Resources**
-- [❓ FAQs]((https://github.com/ProtoModder/Project-Imp/wiki/faqs)
+- [❓ FAQs](https://github.com/ProtoModder/Project-Imp/wiki/faqs)
 - [🤝 Community Contributions]((https://github.com/ProtoModder/Project-Imp/wiki/community-contributions)
 - [📜 License Information](#license-information)
 
