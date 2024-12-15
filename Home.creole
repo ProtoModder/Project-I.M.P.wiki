@@ -1,0 +1,26 @@
+= Project: Imp Wiki =
+
+Welcome to the **Project: Imp** Wiki! This is your one-stop resource for understanding, modifying, and enhancing the Toybox Alpha V1 3D Printer.
+
+== Getting Started ==
+- [[Introduction]]
+- [[Completed Tasks]]
+- [[To-Do List]]
+
+== Technical Guides ==
+- [[Hardware Modifications]]
+- [[Firmware Guides]]
+- [[Pi Zero 2 and SKR Pico Setup]]
+
+== Resources ==
+- [[FAQs]]
+- [[Community Contributions]]
+- [[License Information]]
+
+== Quick Links ==
+{{image url="https://github.com/ProtoModder/Project-Imp/blob/main/images/Pi_zero_2_uart.jpg?raw=true" title="Pi Zero 2 UART Setup"}}
+- [Repository](https://github.com/ProtoModder/Project-Imp)
+- [Issues](https://github.com/ProtoModder/Project-Imp/issues)
+- [Pull Requests](https://github.com/ProtoModder/Project-Imp/pulls)
+
+Thank you for being part of the **Project: Imp** journey!
