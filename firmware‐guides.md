@@ -55,5 +55,3 @@ This page provides detailed instructions for setting up, configuring, and optimi
 - Test compatibility with the MKS TFT interface.
 
 ---
-
-This adjustment provides clarity about the current status of Marlin testing and includes essential notes about the MKS Robin Nano v1.1 board and MKS TFT repository. Let me know if you'd like further refinements! 🚀✨
