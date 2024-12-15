@@ -12,6 +12,7 @@ Welcome to the **Project: Imp** Wiki! 🎉 This is your one-stop resource for un
 ---
 
 ## 🔧 **Technical Guides**
+- [📐 Stock Slicer Settings](https://github.com/ProtoModder/Project-Imp/wiki/stock%E2%80%90slicer%E2%80%90settings)
 - [🛠️ Hardware Modifications](#hardware-modifications)
 - [⚙️ Firmware Guides](#firmware-guides)
 
