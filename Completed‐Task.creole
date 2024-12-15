@@ -2,27 +2,28 @@
 
 Below is a list of tasks successfully completed as part of the **Project: Imp** initiative. Each milestone represents a significant step in transforming the Toybox Alpha V1 3D Printer into a highly customizable and efficient platform.
 
-== 1. BTT SKR Pico and Pi Zero 2 Deployment ==
-Successfully deployed the BTT SKR Pico and Pi Zero 2 configuration. This hardware combination enhances the printer's processing power and allows for more advanced firmware options like Klipper.
+== Completed Milestones ==
+- [x] **BTT SKR Pico and Pi Zero 2 Deployment**  
+    Successfully deployed the BTT SKR Pico and Pi Zero 2 configuration. This hardware combination enhances the printer's processing power and allows for more advanced firmware options like Klipper.
 
-== 2. Basic Mechanical Modifications ==
-Initial tweaks to improve:
-- Print quality
-- Structural stability
-- Heat dissipation
+- [x] **Basic Mechanical Modifications**  
+    Initial tweaks to improve:
+    * Print quality
+    * Structural stability
+    * Heat dissipation  
+    These changes laid the groundwork for future mechanical upgrades.
 
-These changes laid the groundwork for future mechanical upgrades.
+- [x] **Preliminary Firmware Exploration**  
+    Tested Klipper firmware on custom hardware. Established baseline compatibility for:
+    * Smooth motion control
+    * Advanced features such as input shaping.
 
-== 3. Preliminary Firmware Exploration ==
-Tested Klipper firmware on custom hardware. Established baseline compatibility for:
-- Smooth motion control
-- Advanced features such as input shaping
+- [x] **Repository Initialization**  
+    Set up the GitHub repository with essential documentation, configuration files, and images to guide users.
 
-== 4. Repository Initialization ==
-Set up the GitHub repository with essential documentation, configuration files, and images to guide users.
-
-== 5. UART Configuration ==
-Configured the Pi Zero 2 UART for seamless communication with the SKR Pico board.
+- [x] **UART Configuration**  
+    Configured the Pi Zero 2 UART for seamless communication with the SKR Pico board.  
+    {{image url="https://github.com/ProtoModder/Project-Imp/blob/main/images/Pi_zero_2_uart.jpg?raw=true" title="Pi Zero 2 UART Setup"}}
 
 == What's Next? ==
 Check out the [[To-Do List]] for tasks currently in progress and planned enhancements.
