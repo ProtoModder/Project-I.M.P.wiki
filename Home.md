@@ -6,7 +6,7 @@ Welcome to the **Project: Imp** Wiki! 🎉 This is your one-stop resource for un
 
 ## 🚀 **Getting Started**
 - [📘 Introduction](https://github.com/ProtoModder/Project-Imp/wiki/introduction)
-- [✅ Completed Tasks](https://github.com/ProtoModder/Project-Imp/wiki/completed-task)
+- [✅ Completed Tasks](https://github.com/ProtoModder/Project-Imp/wiki/Completed-Task)
 - [📝 To-Do List](https://github.com/ProtoModder/Project-Imp/wiki/to-do-list)
 
 ---
