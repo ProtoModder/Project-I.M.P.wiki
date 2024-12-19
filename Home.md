@@ -8,6 +8,7 @@ Welcome to the **Project: Imp** Wiki! 🎉 This is your one-stop resource for un
 - [📘 Introduction](https://github.com/ProtoModder/Project-Imp/wiki/introduction)
 - [✅ Completed Tasks](https://github.com/ProtoModder/Project-Imp/wiki/Completed%E2%80%90Task)
 - [📝 To-Do List](https://github.com/ProtoModder/Project-Imp/wiki/to%E2%80%90do%E2%80%90list)
+- [🔓 Toybox Alpha Jailbreak Mod](https://github.com/ProtoModder/Project-Imp/wiki/Toybox-Alpha-Jail-Break-Mod)
 
 ---
 
@@ -36,7 +37,6 @@ Visit the [repository](https://github.com/ProtoModder/Project-Imp) to download t
 ---
 
 ## 🔗 **Quick Links**
-![Pi Zero 2 UART Setup](https://github.com/ProtoModder/Project-Imp/blob/main/images/Pi_zero_2_uart.jpg?raw=true)
 - [📂 Repository](https://github.com/ProtoModder/Project-Imp)
 - [🐛 Issues](https://github.com/ProtoModder/Project-Imp/issues)
 - [🔃 Pull Requests](https://github.com/ProtoModder/Project-Imp/pulls)
