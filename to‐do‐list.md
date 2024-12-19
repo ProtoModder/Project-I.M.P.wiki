@@ -5,7 +5,7 @@ This page outlines the tasks and goals that are currently in progress or planned
 ---
 
 ## 🔄 **In Progress**
-- [ ] **Toybox Alpha Jailbreak Mod**  
+- [⏳] **Toybox Alpha Jailbreak Mod**  
     - Finalize hardware and software integration for the Pi Zero 2.  
     - Document detailed installation steps and configuration options.  
     - Ensure seamless switching between OEM and third-party slicing systems.
