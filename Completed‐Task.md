@@ -1,6 +1,6 @@
 ### **Completed Tasks**
 
-Below is a list of tasks successfully completed as part of the **Project: Imp** initiative. Each milestone represents a significant step in transforming the Toybox Alpha V1 3D Printer into a highly customizable and efficient platform.
+Below is a list of tasks successfully completed as part of the **Project: I.M.P.** initiative. Each milestone represents a significant step in transforming the Toybox Alpha V1 3D Printer into a highly customizable and efficient platform.
 
 ---
 
