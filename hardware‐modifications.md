@@ -1,6 +1,6 @@
 # 🛠️ **Hardware Modifications**
 
-This page details all hardware upgrades and tweaks explored as part of **Project: Imp**. The focus is on pushing the Toybox Alpha V1 to its limits through innovative modifications.
+This page details all hardware upgrades and tweaks explored as part of **Project: I.M.P**. The focus is on pushing the Toybox Alpha V1 to its limits through innovative modifications.
 
 ---
 
