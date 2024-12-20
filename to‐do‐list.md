@@ -41,10 +41,6 @@ This page outlines the tasks and goals that are currently in progress or planned
     - Add a full-metal throat for higher-temperature printing.  
     - Test with advanced materials like ABS and PETG.
 
-- ❌ **Multi-Material Printing**  
-    - Develop a compact multi-material unit (MMU) for the Toybox Alpha.  
-    - Test slicing and print workflows for multi-material capability.
-
 - ❌ **Dual Extrusion**  
     - Add a secondary extruder for dual-material or multi-color prints.  
     - Document setup and calibration.
@@ -56,6 +52,43 @@ This page outlines the tasks and goals that are currently in progress or planned
 - ❌ **Auto Bed Leveling Sensor**  
     - Integrate a bed leveling sensor for consistent first layers.  
     - Adjust Klipper settings to automate the leveling process.
+
+---
+
+## 💡 **Exploration Ideas**
+- 🌀 **G-code Sender Development**  
+    - Create a standalone G-code sender for the Toybox Alpha to bypass the OEM slicing system.  
+    - Include features like wireless file transfer and live print monitoring.
+
+- ⚙️ **Custom Firmware Modifications**  
+    - Develop software that allows EEPROM settings to be modified directly from a user-friendly interface.  
+    - Explore the feasibility of enabling pressure advance with stock hardware.
+
+- 🔄 **Reversible Mods**  
+    - Design modifications (e.g., hotend upgrades, cooling systems) that can be reverted to stock functionality without permanent alterations.
+
+- 🛠️ **Energy Efficiency Upgrades**  
+    - Investigate ways to reduce power consumption for both the printer and auxiliary components like the Pi Zero.  
+    - Test alternative power sources, such as high-efficiency buck converters.
+
+- 🔧 **Filament Runout and Jam Detection**  
+    - Implement basic sensors to detect filament runout or jams and pause prints automatically.  
+    - Test compatibility with existing hardware and OctoPrint plugins.
+
+- 🔬 **Noise Reduction Techniques**  
+    - Explore methods to make the printer quieter, such as adding dampeners or insulating the enclosure.  
+
+- 🌡️ **Thermal Monitoring Add-Ons**  
+    - Integrate thermal monitoring for hotend and bed to track performance over time.  
+    - Display real-time temperature data in OctoPrint.
+
+- 🧑‍🔬 **Material Compatibility Tests**  
+    - Experiment with flexible filaments (TPU) or high-strength composites (carbon fiber blends).  
+    - Document slicer settings and hardware modifications needed for optimal results.
+
+- 🛠️ **Compact Multi-Material Unit (MMU)**  
+    - Design and test a compact MMU for the Toybox Alpha.  
+    - Explore slicing workflows and print capabilities for multi-material functionality.
 
 ---
 
