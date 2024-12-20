@@ -77,4 +77,4 @@ Support is community-driven. You can:
 
 ---
 
-Have more questions? Feel free to open a [discussion](https://github.com/ProtoModder/Project-I.M.P/discussions) or submit an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) on the GitHub repository. 🚀
+Have more questions? Feel free to open a [discussion on discord][(https://github.com/ProtoModder/Project-I.M.P/discussions](https://discord.gg/MRNPytp6)) or submit an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) on the GitHub repository. 🚀
