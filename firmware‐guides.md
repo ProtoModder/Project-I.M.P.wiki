@@ -1,6 +1,6 @@
 ## ⚙️ **Firmware Guides**
 
-This page provides detailed instructions for setting up, configuring, and optimizing firmware for the Toybox Alpha V1 as part of **Project: Imp**. Klipper has been tested successfully, while Marlin is currently untested.
+This page provides detailed instructions for setting up, configuring, and optimizing firmware for the Toybox Alpha V1 as part of **Project: I.M.P**. Klipper has been tested successfully, while Marlin is currently untested.
 
 ---
 
