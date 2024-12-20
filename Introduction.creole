@@ -1,16 +1,36 @@
-= Introduction =
+# **Introduction** 🎉
 
-**Project: Imp** is an open-source initiative aimed at transforming the Toybox Alpha V1 3D Printer into a modder's dream. This wiki serves as the primary documentation hub, offering guides, insights, and updates on the project's progress.
+Welcome to **Project: Imp**, an open-source initiative dedicated to transforming the Toybox Alpha V1 3D Printer into a modder's paradise. This wiki is your go-to resource for all things related to the project, including guides, insights, and progress updates. Let’s unlock the true potential of your Toybox Alpha together! 🚀
 
-== Objectives ==
-- Unlock the potential of the Toybox Alpha V1 through advanced firmware and hardware modifications.
-- Share clear, actionable guides for modding enthusiasts.
-- Build a community-driven resource for innovation.
+---
 
-== Compatibility ==
-While this project focuses on the V1 electronics, most modifications are compatible with both the V1 and V2 due to their shared mechanical structure.
+## 🎯 **Objectives**
+- 🛠️ **Unleash Potential**: Unlock the capabilities of the Toybox Alpha V1 through advanced firmware and hardware modifications.
+- 📘 **Actionable Guides**: Share clear, step-by-step instructions tailored for modding enthusiasts.
+- 🌐 **Community Innovation**: Foster a community-driven resource that empowers users to push boundaries.
 
-== How to Get Started ==
-1. Familiarize yourself with the printer's original specs.
-2. Explore the repository for available guides and firmware.
-3. Begin with basic tweaks or dive straight into advanced mods.
+---
+
+## 🔄 **Compatibility**
+While this project primarily focuses on the **Toybox Alpha V1** electronics, most modifications are compatible with both the **V1** and **V2** models due to their shared mechanical design. Check individual guides for specific compatibility notes. ✅
+
+---
+
+## 🚀 **How to Get Started**
+1. 🔍 **Learn the Basics**: Familiarize yourself with the printer's original specs and functionality.
+2. 📂 **Explore the Repository**: Dive into our collection of guides, firmware, and resources.
+3. ⚙️ **Start Modding**: Begin with basic tweaks or jump straight into advanced mods.
+
+---
+
+### 🔓 **First Mod Suggestion: Jailbreak Mod**
+Once completed, we highly recommend starting with the **Jailbreak Mod**. This beginner-friendly modification introduces the ability to:
+- Seamlessly switch between the OEM Toybox ecosystem and third-party slicers like **OrcaSlicer**.
+- Unlock advanced print settings and features via **OctoPrint**.
+- Test the waters of modding while retaining the option to revert to the stock setup.
+
+> **Pro Tip**: The Jailbreak Mod is a great way to enhance functionality without fully committing to advanced hardware changes.
+
+---
+
+Let’s make your Toybox Alpha the ultimate modding platform! 💡 Ready to dive in? Check out our [Getting Started Guide](#). 🚀
