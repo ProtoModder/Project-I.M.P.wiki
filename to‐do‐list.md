@@ -1,6 +1,6 @@
 # 📝 **To-Do List**
 
-This page outlines the tasks and goals that are currently in progress or planned for future implementation as part of **Project: Imp**. Stay tuned as we continue to innovate and expand the capabilities of the Toybox Alpha V1 3D Printer.
+This page outlines the tasks and goals that are currently in progress or planned for future implementation as part of **Project: I.M.P**. Stay tuned as we continue to innovate and expand the capabilities of the Toybox Alpha V1 3D Printer.
 
 ---
 
