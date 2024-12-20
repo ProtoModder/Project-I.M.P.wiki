@@ -46,6 +46,44 @@ Yes. Any modifications performed as part of **Project: I.M.P** will likely void 
 
 ### ❓ Can I reflash the stock firmware if needed?  
 Toybox Labs does not make the stock firmware readily available for reflashing. If you lose access to the original firmware, reinstalling the saved OEM hardware is the only way to revert the printer to its original state.
+### ❓ Why should I move away from the Toybox Labs cloud slicer?
+
+While the Toybox Labs cloud slicer provides simplicity, it comes with several limitations that may hinder advanced printing or customization. Here are some reasons why moving to third-party slicers and independent workflows is beneficial:
+
+#### 🚀 **Advantages of Leaving the Cloud Slicer**:
+1. **Full Control Over Print Settings**:  
+   With slicers like **OrcaSlicer**, **PrusaSlicer**, or **Cura**, you gain complete control over settings such as:
+   - Layer height.
+   - Print speeds.
+   - Retraction settings.
+   - Custom start and end G-code.
+
+2. **Improved Print Quality**:  
+   Advanced slicers offer features like:
+   - Adaptive layer heights for better detail.  
+   - Pressure advance for precise extrusion control.  
+   - Input shaping to reduce vibrations and improve surface finish (post-Klipper).
+
+3. **No File Size or Complexity Limits**:  
+   The Toybox cloud slicer is limited in handling complex or large files. Third-party slicers can process detailed models without such constraints.
+
+4. **Offline Printing**:  
+   Avoid dependency on internet connectivity by managing your prints locally with tools like **OctoPrint**. This ensures reliability and data security.
+
+5. **Access to Advanced Features**:  
+   Independent slicers enable access to advanced features like:
+   - Multi-material printing.  
+   - Custom infill patterns.  
+   - Better support structures tailored to your prints.
+
+6. **Freedom from a Closed Ecosystem**:  
+   The Toybox Labs cloud slicer is a closed system that restricts how you interact with your printer. With third-party tools, you have the freedom to experiment, modify, and optimize every aspect of your workflow.
+
+#### 🤔 **Why Keep the Toybox Cloud Slicer as an Option?**
+For users who prefer simplicity, the **Jailbreak Mod** allows dual usage. You can retain access to the cloud slicer for quick, pre-sliced prints while unlocking the flexibility of third-party tools. This ensures you’re not locked into one ecosystem and can switch based on your needs.
+
+#### 💡 **Bottom Line**:
+Leaving the Toybox Labs cloud slicer isn't about abandoning convenience—it's about gaining flexibility, control, and the ability to push your 3D printer beyond its stock capabilities. If you're ready to unlock your printer's potential, this is the way forward.
 
 ---
 
