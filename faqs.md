@@ -4,67 +4,74 @@
 
 ## 🔄 **General Questions**
 
-### ❓ What is **Project: Imp**?  
-**Project: Imp** is an open-source initiative aimed at modifying and enhancing the Toybox Alpha V1 3D Printer. These mods are designed to improve the printer's performance, reliability, and versatility.
+### ❓ What is **Project: I.M.P**?  
+**Project: I.M.P** (*Initial Modding Platform*) is an open-source initiative focused on modifying and enhancing the Toybox Alpha V1 3D Printer. These mods aim to improve the printer's performance, reliability, and versatility, turning it into a modders’ haven for 3D printing enthusiasts.
 
 ### ❓ What does this project aim to achieve?  
-The goal of **Project: Imp** is to transform the Toybox Alpha V1 into a fully customizable, high-performance platform, turning it into a modders’ haven for 3D printing enthusiasts.
+The goal of **Project: I.M.P** is to unlock the full potential of the Toybox Alpha V1, creating a fully customizable, high-performance platform that empowers users to take complete control of their 3D printing experience.
 
 ---
 
 ## ⚙️ **Modifications and Compatibility**
 
 ### ❓ Will these mods work with the Toybox Labs ecosystem?  
-No. These modifications remove compatibility with the Toybox Labs ecosystem, including their proprietary cloud slicer and mobile app integration. You will need to switch to an independent slicer (e.g., Cura, PrusaSlicer, or OrcaSlicer) and manage prints locally or via an alternative system like Klipper’s web interface.
+The **Jailbreak Mod** is the **only modification** that retains compatibility with the Toybox Labs ecosystem. It makes the OEM slicing system optional rather than mandatory, enabling users to:  
+- Seamlessly switch between the Toybox Labs cloud slicer and third-party slicers like **OrcaSlicer**.  
+- Enjoy advanced print settings and file management through platforms like **OctoPrint**.  
+
+All other modifications will remove compatibility with the OEM ecosystem, requiring the use of independent slicers and local file management.
 
 ### ❓ Can I revert back to the original Toybox setup?  
-If you’re swapping out the hardware entirely (e.g., using an SKR Pico), you can preserve the ability to revert by saving the original components. To revert:
-1. Remove the modified hardware and firmware.
-2. Reinstall the stock hardware and components.  
+Yes, especially if you keep the original hardware intact.  
+- For the **Jailbreak Mod**, no permanent changes are made, so you can revert by removing the modifications.  
+- For hardware swaps (e.g., replacing the stock board with an SKR Pico), save the OEM components for a full restoration.  
 
-Note: Toybox Labs does not make the stock firmware easily accessible for independent reflashing. Retaining the original hardware is the easiest way to ensure reversibility.
+**Important:** Toybox Labs does not provide easy access to the stock firmware for reflashing, so keeping the original hardware is the simplest way to revert.
 
 ---
 
 ## 🔧 **Technical Questions**
 
 ### ❓ Do I need advanced knowledge to perform these mods?  
-Yes. These modifications are intended for experienced users who are comfortable with 3D printer hardware, firmware, and troubleshooting. Proceed with caution if you're not familiar with these areas.
+Yes. These modifications are intended for experienced users familiar with 3D printer hardware, firmware, and troubleshooting. If you’re new to these areas, proceed with caution and consider seeking assistance from the community.
 
 ### ❓ Will these mods void my warranty?  
-Yes. Any modifications performed as part of **Project: Imp** will likely void the manufacturer’s warranty. Proceed at your own discretion.
+Yes. Any modifications performed as part of **Project: I.M.P** will likely void the manufacturer’s warranty. Make sure you’re comfortable with this before proceeding.
 
 ### ❓ What boards and firmware are compatible with these mods?  
-- **Boards**: BTT SKR Pico, MKS Robin Nano v1.1 (stock board).  
-- **Firmware**: Klipper is tested and recommended. Marlin is under investigation and currently untested.
+- **Boards:** BTT SKR Pico, MKS Robin Nano v1.1 (stock board).  
+- **Firmware:** Klipper is highly recommended and extensively tested. Marlin is under investigation but currently untested.  
 
 ### ❓ Can I reflash the stock firmware if needed?  
-Toybox Labs does not make it easy to obtain the stock firmware for independent reflashing. If you lose the original firmware and have replaced the stock hardware, reverting to the original Toybox setup will require reinstalling the saved OEM hardware components.
+Toybox Labs does not make the stock firmware readily available for reflashing. If you lose access to the original firmware, reinstalling the saved OEM hardware is the only way to revert the printer to its original state.
 
 ---
 
 ## 📂 **Usage and Community Support**
 
 ### ❓ How do I start using the modified printer?  
-After applying the modifications, you will:
-1. Install an independent slicer like Cura or OrcaSlicer.
-2. Configure the slicer to match the updated printer settings.
-3. Use a new printing workflow, such as managing G-code locally or through Klipper’s web interface.
+After applying the **Jailbreak Mod**, you will:  
+1. Switch between the Toybox Labs ecosystem and third-party slicers like Cura, OrcaSlicer, or PrusaSlicer.  
+2. Configure slicer profiles for advanced print settings.  
+3. Use enhanced workflows, such as managing G-code files via **OctoPrint**, while retaining the option to use the OEM setup.  
+
+For other mods, the workflow will involve transitioning fully to independent slicers and platforms.
 
 ### ❓ Where can I find support for these mods?  
-Support is community-driven. You can:
-- Check the [GitHub Discussions](https://github.com/ProtoModder/Project-Imp/discussions) for help.
-- Open an issue or pull request if you encounter bugs or have suggestions.
+Support is community-driven. You can:  
+- Join discussions on the [GitHub Discussions](https://github.com/ProtoModder/Project-I.M.P/discussions) page.  
+- Open an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) or [pull request](https://github.com/ProtoModder/Project-I.M.P/pulls) for bugs or suggestions.
 
 ---
 
 ## ⚠️ **Important Notes**
 
-- These modifications significantly alter the printer’s original functionality.  
-- Retain the original hardware if you want the option to revert back to the Toybox Labs ecosystem.  
-- Toybox Labs firmware is not easily accessible for reflashing; consider this before proceeding.  
-- Proceed with caution and ensure you understand the risks involved before attempting these mods.
+- The **Jailbreak Mod** retains OEM slicer compatibility, making it an optional feature rather than a mandatory, closed system.  
+- Other modifications will fully disconnect the printer from the Toybox Labs ecosystem.  
+- Always retain the original hardware if you wish to revert back to the OEM setup in the future.  
+- Toybox Labs firmware is not easily accessible for independent reflashing, so plan accordingly.  
+- Proceed with caution and understand the risks involved before attempting any modifications.  
 
 ---
 
-Have more questions? Feel free to open a [discussion](https://github.com/ProtoModder/Project-Imp/discussions) or submit an issue on the GitHub repository. 🚀
+Have more questions? Feel free to open a [discussion](https://github.com/ProtoModder/Project-I.M.P/discussions) or submit an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) on the GitHub repository. 🚀
