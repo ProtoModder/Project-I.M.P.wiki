@@ -5,7 +5,7 @@
 ## 🔄 **General Questions**
 
 ### ❓ What is **Project: I.M.P**?  
-**Project: I.M.P** (*Initial Modding Platform*) is an open-source initiative focused on modifying and enhancing the Toybox Alpha V1 3D Printer. These mods aim to improve the printer's performance, reliability, and versatility, turning it into a modders’ haven for 3D printing enthusiasts.  
+**Project: I.M.P** (*Initial Modding Platform*) is an open-source initiative focused on modifying and enhancing the Toybox Alpha V1 3D Printer. These mods aim to improve the printer's performance, reliability, and versatility, turning it into a modders’ haven for 3D printing enthusiasts.
 
 > **Important:** **Project: I.M.P** is **not affiliated with Toybox Labs** or its proprietary ecosystem.
 
@@ -60,9 +60,11 @@ After applying the **Jailbreak Mod**, you will:
 For other mods, the workflow will involve transitioning fully to independent slicers and platforms.
 
 ### ❓ Where can I find support for these mods?  
-Support is community-driven. You can:  
-- Join discussions on the [GitHub Discussions](https://github.com/ProtoModder/Project-I.M.P/discussions) page.  
-- Open an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) or [pull request](https://github.com/ProtoModder/Project-I.M.P/pulls) for bugs or suggestions.
+Join the **[ToyBox 3D Printer Modders Guild on Discord](https://discord.gg/MRNPytp6)**!  
+This is the best place to:  
+- Connect with other enthusiasts.  
+- Ask questions about mods and configurations.  
+- Share your progress and troubleshoot issues.  
 
 ---
 
@@ -77,4 +79,4 @@ Support is community-driven. You can:
 
 ---
 
-Have more questions? Feel free to open a [discussion on discord][(https://github.com/ProtoModder/Project-I.M.P/discussions](https://discord.gg/MRNPytp6)) or submit an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) on the GitHub repository. 🚀
+Have more questions? Join the **[ToyBox 3D Printer Modders Guild on Discord](https://discord.gg/MRNPytp6)** or submit an [issue](https://github.com/ProtoModder/Project-I.M.P/issues) on the GitHub repository. 🚀
