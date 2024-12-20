@@ -23,7 +23,7 @@ Welcome to the **Project: I.M.P** Wiki! 🎉 This is your one-stop resource for 
 ## 📂 **Resources**
 - [❓ FAQs](https://github.com/ProtoModder/Project-I.M.P/wiki/faqs)
 - [🤝 Community Contributions](https://github.com/ProtoModder/Project-I.M.P/wiki/community-contributions)
-- [📜 License Information](#license-information)
+
 
 ---
 
