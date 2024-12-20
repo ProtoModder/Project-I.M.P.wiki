@@ -5,7 +5,9 @@
 ## 🔄 **General Questions**
 
 ### ❓ What is **Project: I.M.P**?  
-**Project: I.M.P** (*Initial Modding Platform*) is an open-source initiative focused on modifying and enhancing the Toybox Alpha V1 3D Printer. These mods aim to improve the printer's performance, reliability, and versatility, turning it into a modders’ haven for 3D printing enthusiasts.
+**Project: I.M.P** (*Initial Modding Platform*) is an open-source initiative focused on modifying and enhancing the Toybox Alpha V1 3D Printer. These mods aim to improve the printer's performance, reliability, and versatility, turning it into a modders’ haven for 3D printing enthusiasts.  
+
+> **Important:** **Project: I.M.P** is **not affiliated with Toybox Labs** or its proprietary ecosystem.
 
 ### ❓ What does this project aim to achieve?  
 The goal of **Project: I.M.P** is to unlock the full potential of the Toybox Alpha V1, creating a fully customizable, high-performance platform that empowers users to take complete control of their 3D printing experience.
@@ -66,9 +68,10 @@ Support is community-driven. You can:
 
 ## ⚠️ **Important Notes**
 
-- The **Jailbreak Mod** retains OEM slicer compatibility, making it an optional feature rather than a mandatory, closed system.  
-- Other modifications will fully disconnect the printer from the Toybox Labs ecosystem.  
-- Always retain the original hardware if you wish to revert back to the OEM setup in the future.  
+- **The Jailbreak Mod offers dual usage.** You can switch between the OEM Toybox ecosystem and custom slicer workflows.  
+- **Other modifications will fully disconnect the printer from the Toybox Labs ecosystem.**  
+- **Project: I.M.P is not affiliated with Toybox Labs.** All modifications are independent and community-driven.  
+- Retain the original hardware if you wish to revert to the OEM setup in the future.  
 - Toybox Labs firmware is not easily accessible for independent reflashing, so plan accordingly.  
 - Proceed with caution and understand the risks involved before attempting any modifications.  
 
