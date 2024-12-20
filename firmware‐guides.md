@@ -17,7 +17,7 @@ This page provides detailed instructions for setting up, configuring, and optimi
    - Flash the firmware to the SKR Pico using a USB connection.
 
 3. 🛠️ **Edit `printer.cfg`**:
-   - Use the provided `printer.cfg` file from the [repository](https://github.com/ProtoModder/Project-Imp) as a starting point.
+   - Use the provided `printer.cfg` file from the [repository](https://github.com/ProtoModder/Project-I.M.P) as a starting point.
    - Configure settings for:
      - Stepper motor pins.
      - Endstops.
