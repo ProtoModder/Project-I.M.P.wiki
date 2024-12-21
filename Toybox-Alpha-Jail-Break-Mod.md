@@ -17,10 +17,12 @@ At **Project: Imp**, our goal is to empower users by breaking barriers and provi
 | **Component**                  | **Details**                                                                                          |
 |--------------------------------|------------------------------------------------------------------------------------------------------|
 | **Pi Zero 2**                  | Recommended for compact integration.                                                                |
-| **Jail Break Controller Adapter** | Requires: <ul><li>8x M3x4x5 heat set nuts</li><li>4x M3 screws</li><li>4 OEM screws.</li></ul> |
+| **Jail Break Controller Adapter** | Requires: <ul><li>8x M3x4x5 heat set nuts</li><li>4x M3 screws</li><li>4 OEM screws.</li></ul> *(Available in the 3D Models Repository)* |
 | **Right-angle USB B to USB C Adapter** | Required for data connection to the OEM board. A right-angle **Micro USB** adapter is unavailable. |
-| **Wi-Fi Spacer** and **Pi Wi-Fi Adapter** | Requires: <ul><li>8x M2.5 screws</li><li>4 brass M3 standoffs</li></ul> |
+| **Wi-Fi Spacer** and **Pi Wi-Fi Adapter** | Requires: <ul><li>8x M2.5 screws</li><li>4 brass M3 standoffs</li></ul> *(Available in the 3D Models Repository)* |
 | **Power Modifications**        | Spliced **5V and Ground connections** from the board or a **buck converter** for power.             |
+
+> 📝 *The **Jail Break Controller Adapter**, **Wi-Fi Spacer**, and **Pi Wi-Fi Adapter** will be available in the **3D Models Repository** for download.*
 
 ### **Software Requirements**
 - **OctoPrint:** Install on the Pi Zero 2.  
@@ -94,6 +96,15 @@ At **Project: Imp**, our goal is to empower users by breaking barriers and provi
 
 ---
 
+## 📂 **Notes on 3D Models Repository**
+- The following printable components will be uploaded to the **3D Models Repository**:  
+   - **Jail Break Controller Adapter**  
+   - **Wi-Fi Spacer**  
+   - **Pi Wi-Fi Adapter**  
+- Verify availability before proceeding with the installation steps.  
+
+---
+
 ## 🤝 **Support & Community**
 For questions, troubleshooting, or sharing your success, join the **Toybox Alpha Modders Guild Discord**:  
 👉 [Join Here](https://discord.gg/MRNPytp6)  
@@ -105,6 +116,7 @@ For questions, troubleshooting, or sharing your success, join the **Toybox Alpha
 |----------------|------------------------------------------------------------------------------------|
 | **2024-12-21** | Initial Wiki Page created for Jailbreak Mod.                                       |
 | **2024-12-21** | Added details about **Jail Break Controller Adapter** and reconfiguration steps.   |
+| **2024-12-21** | Noted that adapter boards and spacers will be available in the **3D Models Repository**. |
 
 ---
 
@@ -114,4 +126,4 @@ For questions, troubleshooting, or sharing your success, join the **Toybox Alpha
 
 ---
 
-Let me know if this version hits the mark or if you'd like further refinements! 🚀
+Let me know if this structure meets your expectations or if you'd like additional refinements! 🚀
