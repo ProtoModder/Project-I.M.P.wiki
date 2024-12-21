@@ -1,64 +1,117 @@
-## **Jailbreaking the Toybox Alpha**
+# 📖 **Jailbreaking the Toybox Alpha** *(Preliminary Guide)*
 
-### **Overview**
-The Jailbreak Mod enhances your Toybox Alpha by making the Toybox Labs cloud slicing system optional. It integrates a Pi Zero 2 running OctoPrint, allowing you to switch seamlessly between the OEM ecosystem and third-party slicers like OrcaSlicer.
-
-At Project: Imp, we believe in giving users the power of choice. Whether you prefer the simplicity of running pre-sliced, straightforward prints or want the ability to become a true enthusiast by controlling every aspect of your print file, this mod opens the door to endless possibilities. With the Jailbreak Mod, you can unlock advanced features while preserving the printer's original functionality, enabling the best of both worlds.
+> 🚧 **This is a preliminary guide. More detailed instructions, along with pictures, will be added soon.**
 
 ---
 
-### **What You’ll Need**
-- **Hardware Requirements**:
-  - **Pi Zero 2** (recommended for compact integration).  
-  - **Right-angle USB B to Micro USB or USB C Adapter**.  
-  - **Micro USB Male-to-Male Adapter** or **USB C to Micro USB Adapter**.  
-  - **Optional Buck Converter** (if not tapping directly into the board for power).  
-  - Soldering tools (optional, for splicing power connections).  
-  - Mounting brackets for reconfiguring internal board positions (printable files available in the repository).  
+## **Introduction**  
+The Jailbreak Mod transforms your Toybox Alpha by making the Toybox Labs cloud slicing system optional. By integrating a **Pi Zero 2** running **OctoPrint**, you gain the flexibility to switch seamlessly between the stock ecosystem and third-party slicers like **OrcaSlicer**. This upgrade unlocks advanced functionality while retaining all OEM features, offering the best of both worlds.
 
-- **Software Requirements**:
-  - **OctoPrint** (installed on the Pi Zero 2).  
-  - **OrcaSlicer** or another third-party slicer for creating G-code.  
+At **Project: Imp**, our goal is to empower users by breaking barriers and providing innovative solutions for customization and optimization.
 
 ---
 
-### **Key Notes**
-1. **Power Supply:**
-   - USB power is **not an option**. You will need to:  
-     - **Tap the UART connection** for 5V and Ground.  
-     - Alternatively, use a **buck converter** to supply 5V directly from the printer’s power input.  
+## 🛠️ **What You’ll Need**
 
-2. **Data Connection:**
-   - The UART connection cannot be used for full communication.  
-   - Use a **USB B to Micro USB/USB C Adapter** to connect the printer board to the Pi Zero 2.  
+### **Hardware Requirements**
+| **Component**                  | **Details**                                                                                          |
+|--------------------------------|------------------------------------------------------------------------------------------------------|
+| **Pi Zero 2**                  | Recommended for compact integration.                                                                |
+| **Jail Break Controller Adapter** | Requires: <ul><li>8x M3x4x5 heat set nuts</li><li>4x M3 screws</li><li>4 OEM screws.</li></ul> |
+| **Right-angle USB B to USB C Adapter** | Required for data connection to the OEM board. A right-angle **Micro USB** adapter is unavailable. |
+| **Wi-Fi Spacer** and **Pi Wi-Fi Adapter** | Requires: <ul><li>8x M2.5 screws</li><li>4 brass M3 standoffs</li></ul> |
+| **Power Modifications**        | Spliced **5V and Ground connections** from the board or a **buck converter** for power.             |
 
-3. **Board Reconfiguration:**
-   - Adapter brackets are required to reposition the internal boards and fit the Pi Zero 2 inside the Toybox Alpha case.  
-
----
-
-### **Installation Steps**
-
-#### 1. **Prepare the Hardware**
-- Connect the printer’s USB B port to the Pi Zero 2 using the right-angle USB adapter.  
-- Splice into the UART pins on the board to tap into 5V and Ground.  
-
-#### 2. **Install OctoPrint on the Pi Zero 2**
-- Flash OctoPrint onto a microSD card and configure it for use with the Toybox Alpha.  
-- Ensure the printer is recognized when connected via USB.  
-
-#### 3. **Mount the Pi Zero 2**
-- Install the Pi Zero 2 inside the printer case using printed adapter brackets.  
-- Reposition internal boards for a snug fit.  
-
-#### 4. **Set Up OrcaSlicer**
-- Configure OrcaSlicer to generate G-code for the Toybox Alpha.  
-- Test slicing and sending prints through OctoPrint.  
+### **Software Requirements**
+- **OctoPrint:** Install on the Pi Zero 2.  
+- **OrcaSlicer:** Configure for generating G-code compatible with the Toybox Alpha.  
 
 ---
 
-### **Capabilities After Jailbreaking**
-- Use OrcaSlicer or other advanced slicers with full control over print settings.  
-- Access EEPROM for tweaking printer parameters (e.g., M500 commands).  
-- Enable remote monitoring and print management through OctoPrint.  
-- Retain the option to use Toybox Labs’ cloud slicing software.
+## 💡 **Key Notes**
+
+- **Power Supply:**  
+   - USB power is **not an option**. Use:  
+     - **UART pins** for 5V and Ground, or  
+     - A **buck converter** directly from the printer's power input.
+
+- **Data Connection:**  
+   - UART is insufficient for full communication. Connect the **OEM board** to the **Pi Zero 2** via a **Right-angle USB B to USB C Adapter**.
+
+- **Board Reconfiguration:**  
+   - **Remove the 4 OEM spacers** from the mainboard and Wi-Fi module.  
+   - Use the **Jail Break Controller Adapter** to push the OEM board **10mm back**, creating space for the front connector.
+
+- **Wi-Fi Modifications:**  
+   - Install the **Wi-Fi Spacer** and **Pi Wi-Fi Adapter**.  
+   - Secure with **8 M2.5 screws** and **4 brass M3 standoffs**.
+
+---
+
+## 🛠️ **Installation Steps**
+
+### **1. Hardware Setup**
+1. **Prepare Components:**  
+   - Connect the OEM USB B port to the **Pi Zero 2** using the adapter.  
+   - Splice **5V and Ground connections** from the UART pins or a buck converter.
+
+2. **Reconfigure Boards:**  
+   - Remove OEM spacers and reposition boards using the **Jail Break Controller Adapter** and **Wi-Fi Spacer**.
+
+---
+
+### **2. OctoPrint Setup**
+1. Flash **OctoPrint** onto a microSD card.  
+2. Configure the software for the **Toybox Alpha** via USB.  
+
+---
+
+### **3. Pi Zero Installation**
+1. Mount the **Pi Zero 2** using the printed brackets.  
+2. Test connections and ensure the printer is recognized.  
+
+---
+
+### **4. Slicer Configuration**
+1. Set up **OrcaSlicer** to generate compatible G-code.  
+2. Test slicing and sending files through **OctoPrint**.
+
+---
+
+## 📊 **Capabilities After Jailbreaking**
+| **Feature**                    | **Description**                                                                                      |
+|--------------------------------|------------------------------------------------------------------------------------------------------|
+| **Advanced Slicer Support**    | Full compatibility with **OrcaSlicer** and other third-party slicers.                               |
+| **EEPROM Access**              | Enable M500 commands for tweaking printer parameters.                                                |
+| **Remote Monitoring**          | Manage and monitor prints via OctoPrint’s dashboard.                                                |
+| **OEM Compatibility Retained** | Seamless switching between OEM and third-party systems.                                              |
+
+---
+
+## 💡 **Tips**
+- **Testing Connection:** Before installing OctoPrint, ensure the USB data line is properly connected.  
+- **Power Stability:** If using a buck converter, verify voltage output with a multimeter to avoid overloading components.
+
+---
+
+## 🤝 **Support & Community**
+For questions, troubleshooting, or sharing your success, join the **Toybox Alpha Modders Guild Discord**:  
+👉 [Join Here](https://discord.gg/MRNPytp6)  
+
+---
+
+## 📝 **Update Logs**
+| **Date**       | **Change**                                                                         |
+|----------------|------------------------------------------------------------------------------------|
+| **2024-12-21** | Initial Wiki Page created for Jailbreak Mod.                                       |
+| **2024-12-21** | Added details about **Jail Break Controller Adapter** and reconfiguration steps.   |
+
+---
+
+> 🤖 *Parts of this documentation were generated with the help of ChatGPT to ensure clarity and consistency.*  
+
+> 📸 **Pictures and additional detailed steps coming soon. Stay tuned!**
+
+---
+
+Let me know if this version hits the mark or if you'd like further refinements! 🚀
