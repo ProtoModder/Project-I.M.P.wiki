@@ -8,7 +8,7 @@ That's the goal of the [factory-board modification](Toybox-Alpha-Jail-Break-Mod)
 
 ## Which hardware has run Klipper?
 
-The project tested a Pi Zero 2 and SKR Pico communicating over UART. The [sample configuration](https://github.com/ProtoModder/Project-I.M.P/blob/main/Software/readme.md) needs host files and a transport check. It does not establish support for the factory board. Marlin on the stock controller remains unverified.
+The project tested a Pi Zero 2 and SKR Pico communicating over UART. The [sample configuration](https://github.com/ProtoModder/Project-I.M.P/blob/main/Software/readme.md) needs host files and a transport check. It does not establish support for the factory board. The Marlin notes describe a different test on a GD32F303VET6. Check your chip marking before comparing boards.
 
 ## Can I undo the conversion?
 

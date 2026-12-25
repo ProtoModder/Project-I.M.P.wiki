@@ -13,7 +13,7 @@ The original Alpha V1 build used Klipper on a BIGTREETECH SKR Pico V1.0 with a R
 
 ## Factory board: research only
 
-Marlin and stock-board Klipper are not verified installations. An MKS Robin Nano v1.1 has been suggested as a reference, not a confirmed match. Check the actual board, microcontroller and display. Do not flash a reference image as a substitute for identification and a recovery plan.
+The bundled notes report a Marlin test on a GD32F303VET6. Do not assume it applies to the STM32F303VET6. The SKR Pico build does not verify Klipper on the original controller. An MKS Robin Nano v1.1 has been suggested as a reference, not a confirmed match. Check the actual board, microcontroller and display. Do not flash a reference image as a substitute for identification and a recovery plan.
 
 ## Reference repositories
 
