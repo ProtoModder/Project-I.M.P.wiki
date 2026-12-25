@@ -1,8 +1,8 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Stock slicer settings
 
-This page documents the stock slicing parameters for the Toybox Alpha V1, as extracted from G-code logs. These settings are part of the default configuration used in the Toybox Labs ecosystem, retrieved via the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info).
+This page documents the stock slicing parameters for the Toybox Alpha, as extracted from G-code logs. These settings are part of the default configuration used in the Toybox Labs ecosystem, retrieved via the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info).
 
 ## General Print Settings
 

@@ -1,4 +1,4 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Hardware modifications
 

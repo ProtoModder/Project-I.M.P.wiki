@@ -1,4 +1,4 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Frequently asked questions
 
@@ -20,7 +20,7 @@ You can inspect the toolpath and change supports, layer height and speed before 
 
 ## Is this a beginner kit?
 
-No. Expect to identify connectors, check wiring and troubleshoot a printer. Read [the preparation notes](Introduction) before dismantling anything. A V1 mounting bracket fitting a V2 doesn't mean the electronics match.
+No. Expect to identify connectors, check wiring and troubleshoot a printer. Read [the preparation notes](Introduction) before dismantling anything. A matching bracket doesn't mean the electronics match.
 
 ## Where can I get help?
 

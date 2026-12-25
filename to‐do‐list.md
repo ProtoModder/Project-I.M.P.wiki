@@ -1,4 +1,4 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Roadmap
 
@@ -16,7 +16,7 @@ The items below are plans, not released features. See the [build log](Completed%
 ## Not Started
 
 - **Klipper on Stock Hardware**
-    - Investigate compatibility with Toybox Alpha V1's original electronics.
+    - Investigate compatibility with Toybox Alpha's original electronics.
     - Test and document the process for seamless integration.
 
 - **Generic Marlin Profile**
@@ -49,7 +49,7 @@ The items below are plans, not released features. See the [build log](Completed%
     - Document setup and calibration.
 
 - **Heated Bed Integration**
-    - Design and test a compact heated bed solution for the Toybox Alpha V1.
+    - Design and test a compact heated bed solution for the Toybox Alpha.
     - Evaluate power requirements and thermal performance.
 
 - **Auto Bed Leveling Sensor**

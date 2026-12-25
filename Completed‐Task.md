@@ -1,8 +1,8 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Build log
 
-The original Alpha V1 build used a BIGTREETECH SKR Pico and a Pi Zero 2. These notes record that machine, not a guarantee for every board revision.
+The original Alpha build used a BIGTREETECH SKR Pico and a Pi Zero 2. These notes record that machine, not a guarantee for every board revision.
 
 ## BTT SKR Pico and Pi Zero 2 Deployment
 

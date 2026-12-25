@@ -1,4 +1,4 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Before you start
 
@@ -6,7 +6,7 @@ The first question is whether you still want the factory controls. **Keep the or
 
 ## Identify your printer
 
-These notes cover the Alpha V1. The V2 shares mechanical features, but verify mounting holes, connector clearance and board markings on your own machine. Don't use mechanical fit to identify firmware.
+Verify mounting holes, connector clearance and board markings on your own machine. Don't use mechanical fit to identify firmware.
 
 1. Photograph the original assembly, label cables and record the board revision. Disconnect power before opening the printer.
 2. Save your settings and a known-good print for comparison. See the [stock slicer reference](stock%E2%80%90slicer%E2%80%90settings).

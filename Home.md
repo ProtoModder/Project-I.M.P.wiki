@@ -1,8 +1,10 @@
 # ToyBox-Riot / Field manual
 
-**Toybox Alpha V1** · [Files](https://github.com/ProtoModder/ToyBox-Riot) · [Printable parts](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) · [Report a problem](https://github.com/ProtoModder/ToyBox-Riot/issues)
+**Toybox Alpha** · [Files](https://github.com/ProtoModder/ToyBox-Riot) · [Printable parts](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) · [Report a problem](https://github.com/ProtoModder/ToyBox-Riot/issues)
 
-These guides cover the Alpha V1. Custom firmware for a specific hardware revision is in development, not available to flash.
+**OctoPrint piggyback:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
+
+**Smart LCD revision:** Custom firmware is in active development. Scope and release details are TBD.
 
 Start with the controller. If you still use the Toybox app, read the factory-board notes before ordering a replacement.
 

@@ -1,8 +1,8 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # EEPROM and Klipper reference
 
-Use the Alpha V1 values below for comparison. Check your machine before applying a Klipper equivalent.
+Use the Alpha values below for comparison. Check your machine before applying a Klipper equivalent.
 
 The information was sourced from [Tuorum's repository](https://github.com/tuorum/Toybox-3D-Printer-Info) and enriched with additional insights.
 
@@ -75,4 +75,4 @@ Rotation Distance = (Pulley Circumference / Steps per Revolution) * Microsteppin
 
 ---
 
-This page serves as a detailed guide to understanding and translating EEPROM settings into Klipper configurations for the Toybox Alpha V1. Let us know if you'd like additional help or examples! 🚀
+Record your own settings before making changes.

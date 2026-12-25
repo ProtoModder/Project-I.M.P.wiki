@@ -1,6 +1,10 @@
-**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
+**[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Factory controller + OctoPrint
+
+**OctoPrint piggyback:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
+
+The printer generation is unconfirmed. Do not rely on a V1 label or the chip marking alone. If you have a smart LCD, this guide does not establish compatibility. Check the board pinout before wiring.
 
 > **Preliminary build.** The goal is to keep the factory controls while adding local G-code from OrcaSlicer through OctoPrint. Switching between the two paths still needs testing. Do not let two hosts drive the printer at once.
 
