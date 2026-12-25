@@ -2,7 +2,7 @@
 
 # Stock slicer settings
 
-Tuorum’s [G-code notes](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Toybox%20print%20settings%20-%20from%20g-code%20log.txt) contain two job records with different filament totals. The tables summarize the recorded settings. They describe historical jobs and do not establish factory defaults for every revision.
+Tuorum’s [G-code notes](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/Toybox%20print%20settings%20-%20from%20g-code%20log.txt) contain two job records with different filament totals. The tables summarize the recorded settings. They describe historical jobs and do not establish factory defaults for every revision.
 
 **Do not use the 200 × 200 mm bed shape from the comments as measured travel.** [Compare the controller configurations](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/MKS_Robin_Nano_V1%20%28Tuorum%20Repo%29/README.md) and identify the [hardware layout](Tuorum-hardware-reference) first. Temperatures below are values in the files only.
 
@@ -86,7 +86,7 @@ Tuorum’s [G-code notes](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/
 
 The job comments express several speeds as percentages. The base speed depends on the feature being printed. The summary’s 60 mm/s figure cannot convert every percentage to a fixed speed.
 
-The [Kiri:Moto profile](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/toybox.km) and [sample G-code](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/tb2.gcode) are separate artifacts. Neither has been validated as an OrcaSlicer profile or an Alpha Link test job. The [file index](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/files.md) records each source independently.
+The [Kiri:Moto profile](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/toybox.km) and [sample G-code](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/tb2.gcode) are separate artifacts. Neither has been validated as an OrcaSlicer profile or an Alpha Link test job. The [file index](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/files.md) records each source independently.
 
 ## Attribution
 

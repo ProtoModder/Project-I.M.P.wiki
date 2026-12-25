@@ -8,7 +8,7 @@ Disconnect power before opening the printer. Photograph the connectors and keep 
 
 ## Identifying original parts
 
-Compare the [front fan](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Front-Cooling-Fan.jpg) and [part cooling fan](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Part-Cooling-Fan.jpg) with the photos of your own machine. Tuorum’s [repair notes](https://github.com/tuorum/Toybox-3D-Printer-Info/wiki/My-Hardware-Mods) describe the heat break, heatsink and hotend connectors on one printer. They also document a **power and ground mismatch at the replacement Robin Nano v1.2 Wi-Fi header**. Identify the [controller and radio](Tuorum-hardware-reference) before reusing any harness.
+Compare the [front fan](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/Front-Cooling-Fan.jpg) and [part cooling fan](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/Part-Cooling-Fan.jpg) with the photos of your own machine. Tuorum’s [repair notes](https://github.com/tuorum/Toybox-3D-Printer-Info/wiki/My-Hardware-Mods) describe the heat break, heatsink and hotend connectors on one printer. They also document a **power and ground mismatch at the replacement Robin Nano v1.2 Wi-Fi header**. Identify the [controller and radio](Tuorum-hardware-reference) before reusing any harness.
 
 ## Current modifications
 

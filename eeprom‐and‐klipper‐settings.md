@@ -10,9 +10,9 @@ All values below are steps per unit. The [Robin Nano comparison](https://github.
 
 | Source | X | Y | Z | Extruder |
 |---|---:|---:|---:|---:|
-| [Legacy Robin Nano text](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Printer%20Controller/MKS_Robin_Nano_V1/MKS_Robin_Nano_V1_old_firmware/robin_nano_cfg.txt) | 94 | 94 | 385 | 92.617 |
-| [MKS Marlin 2.x](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Printer%20Controller/MKS_Robin_Nano_V1/MKS_Marlin_2x/Configuration.h#L920) | 94.1177 | 94.1177 | 390 | No fourth entry |
-| [Marlin 2.1.2](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Printer%20Controller/MKS_Robin_Nano_V1/Marlin-2.1.2/Configuration.h#L1170) | 93.5 | 93.4 | 390 | 92.617 |
+| [Legacy Robin Nano text](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/Printer%20Controller/MKS_Robin_Nano_V1/MKS_Robin_Nano_V1_old_firmware/robin_nano_cfg.txt) | 94 | 94 | 385 | 92.617 |
+| [MKS Marlin 2.x](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/Printer%20Controller/MKS_Robin_Nano_V1/MKS_Marlin_2x/Configuration.h#L920) | 94.1177 | 94.1177 | 390 | No fourth entry |
+| [Marlin 2.1.2](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/source/Printer%20Controller/MKS_Robin_Nano_V1/Marlin-2.1.2/Configuration.h#L1170) | 93.5 | 93.4 | 390 | 92.617 |
 | [HC32F460 runtime report](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/HC32F460/README.md) | 94.12 | 94.12 | 400 | 92.62 |
 
 The close X and Y values in the MKS and HC32 rows hide a difference on Z. Mixing rows would produce a configuration with no single source.
