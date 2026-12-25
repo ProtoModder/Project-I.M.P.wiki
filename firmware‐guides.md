@@ -40,7 +40,9 @@ The [factory resources](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Sof
 
 ## Factory board: research only
 
-[Tuorum’s bundled notes](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/MKS_Robin_Nano_V1%20%28Tuorum%20Repo%29/README.md) report a Marlin test on a GD32F303VET6. Do not assume it applies to the STM32F303VET6. The SKR Pico build does not verify Klipper on the original controller. An MKS Robin Nano v1.1 has been suggested as a reference, not a confirmed match. Check the actual board, microcontroller and display. Do not flash a reference image as a substitute for identification and a recovery plan.
+The [board photographs and identification notes](Tuorum-hardware-reference) distinguish tuorum’s original controller from a Robin Nano v1.2 fitted during a repair. Older ToyBox-Riot notes report a GD32F303VET6 test. The upstream chip descriptions differ, and the archived image has no verified build record tying it to your board. The SKR Pico conversion only demonstrates Klipper on the replacement controller.
+
+Use the [three configuration comparisons](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/MKS_Robin_Nano_V1%20%28Tuorum%20Repo%29/README.md) to trace the settings. The [complete file index](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/files.md) includes the Marlin headers, ESP3D configuration, controller image and card research. Treat these as historical evidence. No verified stock-board flashing procedure is available here.
 
 ## Reference repositories
 

@@ -12,6 +12,8 @@ Disconnect power before opening the printer. Look for a basic ("dumb") LCD and a
 
 The printer generation is unconfirmed. A V1 label or chip suffix alone is insufficient. If the ESP32 is on the touchscreen board and the motion controller is an HC32F460, stop here and see [03 / Alpha Link](firmware%E2%80%90guides#alpha-link). If you can’t locate the module, [check the layout](Home) before proceeding.
 
+[Compare the separate ESP12F board and controller photos](Tuorum-hardware-reference). The legacy Wi-Fi module used an MKS serial connection. The Pi in this guide uses the controller’s USB interface.
+
 ## What you’ll need
 
 ### Hardware requirements

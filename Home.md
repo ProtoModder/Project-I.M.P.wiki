@@ -6,6 +6,8 @@
 
 Disconnect power before opening the printer. Check the display and look for a separate Wi-Fi module beside the controller. A board suffix or a model filename alone won’t identify your printer generation.
 
+**Separate radio and microSD board?** [Compare tuorum’s controller and ESP12F photographs](Tuorum-hardware-reference) before choosing a project. The guide distinguishes original hardware from the Robin Nano repair.
+
 ### [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod)
 
 **Basic LCD and a separate ESP Wi-Fi module beside the factory controller.** The Pi Zero 2 runs OctoPrint. No printer firmware changes required. The guide is preliminary. If you still use the Toybox app, test each control path separately. Do not let two hosts drive the printer at once.

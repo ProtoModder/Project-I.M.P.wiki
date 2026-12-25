@@ -2,7 +2,9 @@
 
 # Stock slicer settings
 
-This page documents the stock slicing parameters for the Toybox Alpha, as extracted from G-code logs. These settings are part of the default configuration used in the Toybox Labs ecosystem, retrieved via the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info).
+Tuorum’s [G-code notes](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Toybox%20print%20settings%20-%20from%20g-code%20log.txt) contain two job records with different filament totals. The tables summarize the recorded settings. They describe historical jobs and do not establish factory defaults for every revision.
+
+**Do not use the 200 × 200 mm bed shape from the comments as measured travel.** [Compare the controller configurations](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/MKS_Robin_Nano_V1%20%28Tuorum%20Repo%29/README.md) and identify the [hardware layout](Tuorum-hardware-reference) first. Temperatures below are values in the files only.
 
 ## General Print Settings
 
@@ -13,7 +15,7 @@ This page documents the stock slicing parameters for the Toybox Alpha, as extrac
 | **Nozzle Diameter**        | 0.4 mm              |
 | **Extrusion Multiplier**   | 1                   |
 | **Filament Diameter**      | 1.75 mm             |
-| **Material**               | PLA (inferred)      |
+| **Material**               | Unconfirmed      |
 
 ---
 
@@ -21,15 +23,15 @@ This page documents the stock slicing parameters for the Toybox Alpha, as extrac
 
 | Parameter                      | Value                |
 |--------------------------------|----------------------|
-| **Print Speed**                | 60 mm/s             |
+| **Print speed in the author’s summary**                | 60 mm/s             |
 | **Max Print Speed**            | 80 mm/s             |
 | **Travel Speed**               | 60 mm/s             |
 | **Solid Infill Speed**         | 25 mm/s             |
 | **Top Solid Infill Speed**     | 40 mm/s             |
 | **Infill Speed**               | 60 mm/s             |
 | **Perimeter Speed**            | 40 mm/s             |
-| **External Perimeter Speed**   | 60% (24 mm/s)       |
-| **Small Perimeter Speed**      | 80% (48 mm/s)       |
+| **External Perimeter Speed**   | 60%       |
+| **Small Perimeter Speed**      | 80%       |
 | **Bridge Speed**               | 40 mm/s             |
 | **Gap Fill Speed**             | 40 mm/s             |
 | **Retraction Distance**        | 2 mm                |
@@ -42,7 +44,7 @@ This page documents the stock slicing parameters for the Toybox Alpha, as extrac
 | Parameter                      | Value                |
 |--------------------------------|----------------------|
 | **Nozzle Temperature**         | 210°C               |
-| **Bed Temperature**            | 0°C (no heated bed) |
+| **Bed Temperature**            | 0°C in the job |
 | **Cooling Enabled**            | Yes                 |
 | **Fan Always On**              | Yes                 |
 | **Fan Speed**                  | 100%                |
@@ -76,17 +78,15 @@ This page documents the stock slicing parameters for the Toybox Alpha, as extrac
 | **Skirt Distance**             | 4 mm                |
 | **Top/Bottom Solid Layers**    | 3                   |
 | **Seam Position**              | Aligned             |
-| **First Layer Speed**          | 75% (45 mm/s)       |
+| **First Layer Speed**          | 75%       |
 
 ---
 
-## Additional Notes
+## Reading the logs
 
-- These settings are designed for simplicity and compatibility with the Toybox Labs ecosystem.
-- **Important**: Modifications to the printer firmware or hardware will remove compatibility with these settings.
-- The data was extracted from the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info).
+The job comments express several speeds as percentages. The base speed depends on the feature being printed. The summary’s 60 mm/s figure cannot convert every percentage to a fixed speed.
 
----
+The [Kiri:Moto profile](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/toybox.km) and [sample G-code](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/tb2.gcode) are separate artifacts. Neither has been validated as an OrcaSlicer profile or an Alpha Link test job. The [file index](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Tuorum/files.md) records each source independently.
 
 ## Attribution
 

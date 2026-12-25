@@ -4,6 +4,7 @@
 
 [Field manual](Home) · [Before you start](Introduction)
 
+- [Board photos and ESP12F research](Tuorum-hardware-reference)
 - [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod)
 - [02 / Klipper](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md)
 - [03 / Alpha Link](firmware%E2%80%90guides#alpha-link)

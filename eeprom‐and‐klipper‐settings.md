@@ -2,70 +2,38 @@
 
 # EEPROM and Klipper reference
 
-Use the Alpha values below for comparison. Check your machine before applying a Klipper equivalent.
-
-The information was sourced from [Tuorum's repository](https://github.com/tuorum/Toybox-3D-Printer-Info) and enriched with additional insights.
-
----
+Identify the [motion board](Tuorum-hardware-reference) first. A configuration file shows what an author selected at build time. A controller reply shows what was active during one session. Neither proves the values saved in EEPROM after a restart.
 
 ## Motion Configuration
 
-| **Axis**          | **Steps/mm (EEPROM)** | **Rotation Distance (Klipper)** | **Max Feedrate (mm/s)** | **Acceleration (mm/s²)** | **Jerk (mm/s)**  |
-|--------------------|-----------------------|----------------------------------|--------------------------|---------------------------|------------------|
-| **X-Axis**         | `94.1177`            | `34.018 mm` (for a GT2 belt with 20T pulley) | `100.000`               | `1000.000`               | `7.000`          |
-| **Y-Axis**         | `94.1177`            | `34.018 mm` (for a GT2 belt with 20T pulley) | `100.000`               | `1000.000`               | `7.000`          |
-| **Z-Axis**         | `400.0000`           | `8 mm` (for a 2 mm pitch leadscrew with 4 starts) | `10.000`                | `25.000`                 | `0.300`          |
-| **Extruder (E1)**  | `92.617`             | `22.678 mm` (calculated for a standard extruder gear) | `100.000`               | `1000.000`               | `20.000`         |
+All values below are steps per unit. The [Robin Nano comparison](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/MKS_Robin_Nano_V1%20%28Tuorum%20Repo%29/README.md) links the exact headers and the corresponding legacy text file.
 
-**Note**: Rotation distance for Klipper can be calculated as:
-```math
-Rotation Distance = (Pulley Circumference / Steps per Revolution) * Microstepping Factor
-```
+| Source | X | Y | Z | Extruder |
+|---|---:|---:|---:|---:|
+| [Legacy Robin Nano text](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Printer%20Controller/MKS_Robin_Nano_V1/MKS_Robin_Nano_V1_old_firmware/robin_nano_cfg.txt) | 94 | 94 | 385 | 92.617 |
+| [MKS Marlin 2.x](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Printer%20Controller/MKS_Robin_Nano_V1/MKS_Marlin_2x/Configuration.h#L920) | 94.1177 | 94.1177 | 390 | No fourth entry |
+| [Marlin 2.1.2](https://github.com/tuorum/Toybox-3D-Printer-Info/blob/7a8fcb488ad08ef759131c606cd70c5a31f163ba/Printer%20Controller/MKS_Robin_Nano_V1/Marlin-2.1.2/Configuration.h#L1170) | 93.5 | 93.4 | 390 | 92.617 |
+| [HC32F460 runtime report](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/HC32F460/README.md) | 94.12 | 94.12 | 400 | 92.62 |
 
----
-
-## Temperature and Retraction Settings
-
-| **Parameter**               | **EEPROM Value**     | **Klipper Equivalent**          | **Description**                                                     |
-|-----------------------------|----------------------|----------------------------------|---------------------------------------------------------------------|
-| `Retraction Length`         | `3.000 mm`          | `retract_length: 3.0`           | Distance the filament retracts during travel moves.                 |
-| `Retraction Speed`          | `40.000 mm/s`       | `retract_speed: 40.0`           | Speed of filament retraction.                                       |
-| `Retraction Z-Lift`         | `0.000 mm`          | `lift_speed: 0` (omit if unused) | Height the nozzle lifts during retraction.                          |
-| `Retraction Undo Speed`     | `20.000 mm/s`       | `unretract_speed: 20.0`         | Speed at which filament is pushed back after retraction.            |
-| `Max Extruder Temperature`  | `275°C`             | `max_extrude_temp: 275`         | Maximum allowable temperature for the extruder.                     |
-| `PID Settings (Extruder)`   | `P: 24.2800, I: 3.1900, D: 46.2400` | `pid_Kp: 24.280, pid_Ki: 3.190, pid_Kd: 46.240` | PID parameters for maintaining extruder temperature.                |
-
----
+The close X and Y values in the MKS and HC32 rows hide a difference on Z. Mixing rows would produce a configuration with no single source.
 
 ## Printer Dimensions and Limits
 
-| **Dimension**   | **EEPROM Min (mm)** | **EEPROM Max (mm)** | **Klipper Max Position**       | **Size (mm)**  |
-|------------------|---------------------|---------------------|---------------------------------|----------------|
-| **X-Axis**       | `0.000`            | `80.000`            | `max_position: 80`             | `80.000`       |
-| **Y-Axis**       | `0.000`            | `80.000`            | `max_position: 80`             | `80.000`       |
-| **Z-Axis**       | `0.000`            | `98.000`            | `max_position: 98`             | `98.000`       |
+The three Robin Nano configurations give X/Y pairs of 80/80, 80/84 and 76/80 mm respectively. All three specify a Z maximum of 94 mm. The HC32 settings reply does not establish physical travel. An older [ToyBox-Riot table](https://github.com/ProtoModder/ToyBox-Riot/wiki/eeprom%E2%80%90and%E2%80%90klipper%E2%80%90settings/9309d1e092b3891dfe9802699b9d43ef2b211bf0) listed 98 mm for Z without a matching measurement. Keep that figure separate from the file values.
 
-**Note**: In Klipper, these values are configured in the `[stepper_*]` sections with the `position_min` and `position_max` parameters.
+Klipper uses `position_min` and `position_max` in the appropriate stepper sections. See the [configuration reference](https://www.klipper3d.org/Config_Reference.html#stepper) and compare the [SKR Pico example](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Klipper%20Config/printer.cfg) only on matching hardware.
 
----
+## Temperature and Retraction Settings
+
+The [logged print settings](stock%E2%80%90slicer%E2%80%90settings) include a 2 mm slicer retraction. This differs from the older table’s 3 mm firmware value. Identify which component handles retraction. A recorded job temperature, a PID tuple and a maximum temperature each describe a different quantity. The historical table cannot establish a safe heater limit for your machine.
 
 ## Additional Notes
 
-- **Steps/mm to Rotation Distance Conversion**: Klipper requires rotation distance instead of steps/mm. Use the formula:
-  ```math
-  Rotation Distance = (Thread Pitch or Pulley Circumference) / (Steps per Revolution)
-  ```
-  Make sure to account for microstepping (e.g., 1/16).
+For a directly driven axis with known motor and driver settings, [Klipper’s rotation distance guide](https://www.klipper3d.org/Rotation_Distance.html#obtaining-rotation_distance-from-steps_per_mm-or-step_distance) gives
 
-- **PID Calibration for Klipper**: Use the `PID_CALIBRATE` command to recalibrate PID values for your printer:
-  ```gcode
-  PID_CALIBRATE HEATER=extruder TARGET=210
-  SAVE_CONFIG
-  ```
+`rotation_distance = full_steps_per_rotation × microsteps / steps_per_mm`
 
-- **Retraction Settings**: Ensure `retract_length` and `retract_speed` match your filament and extruder capabilities for optimal performance.
-
----
+For example, 200 full steps per turn and 16 microsteps at 400 steps/mm yield 8 mm per turn. That example does not identify the motor, microstepping or gearing in any of these printers. Account for a separate gear ratio when applicable and check the actual mechanics.
 
 ## References
 
