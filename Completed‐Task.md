@@ -4,49 +4,26 @@
 
 The original Alpha build used a BIGTREETECH SKR Pico and a Pi Zero 2. These notes record that machine, not a guarantee for every board revision.
 
-## BTT SKR Pico and Pi Zero 2 Deployment
+## BTT SKR Pico and Pi Zero 2 deployment
 
-Successfully deployed the BTT SKR Pico and Pi Zero 2 configuration.
-🔧 Enhanced the printer’s processing power.
-🚀 Enabled advanced firmware options like Klipper.
+The SKR Pico replaced the factory controller. The Pi Zero 2 ran the Klipper host software.
 
----
+## Basic mechanical modifications
 
-## Basic Mechanical Modifications
+The early changes focused on print quality, frame stability and heat dissipation. See the [hardware notes](hardware%E2%80%90modifications) for the fan and gantry work.
 
-Initial tweaks implemented to improve:
-- Print quality
-- Structural stability
-- Heat dissipation
+## Preliminary firmware exploration
 
-These changes laid the groundwork for future mechanical upgrades.
+The original build notes report motion control and input shaping with Klipper on the replacement hardware. This test did not establish Klipper support on the stock controller.
 
----
+## Repository initialization
 
-## Preliminary Firmware Exploration
+The first project files included setup notes, configuration files and reference images.
 
-Tested Klipper firmware on custom hardware.
-📈 Established compatibility for:
-- Smooth motion control.
-- Advanced features like **input shaping**.
+## UART configuration
 
----
+The Pi Zero 2 used UART to communicate with the SKR Pico. Check the [controller notes](firmware%E2%80%90guides#replacement-board-skr-pico) before using the sample configuration.
 
-## Repository Initialization
+### What’s next?
 
-📂 Set up the GitHub repository with:
-- Essential documentation.
-- Configuration files.
-- Reference images to guide users.
-
----
-
-## UART Configuration
-
-🔌 Configured the Pi Zero 2 UART for seamless communication with the SKR Pico board.
-
----
-
-### What’s Next?
-
-Check out the [To-Do List](to%E2%80%90do%E2%80%90list) for tasks currently in progress and planned enhancements.
+[Roadmap](to%E2%80%90do%E2%80%90list) · [Return to the field manual](Home)

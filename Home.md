@@ -1,19 +1,30 @@
 # ToyBox-Riot / Field manual
 
-**Toybox Alpha** · [Files](https://github.com/ProtoModder/ToyBox-Riot) · [Printable parts](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) · [Report a problem](https://github.com/ProtoModder/ToyBox-Riot/issues)
+**Toybox Alpha** · [Project files](https://github.com/ProtoModder/ToyBox-Riot) · [Before you start](Introduction) · [Report a problem](https://github.com/ProtoModder/ToyBox-Riot/issues)
 
-**Jailbreak mod (OctoPrint piggyback):** OctoPrint runs on a Raspberry Pi. No printer firmware changes or flashing are required.
+## Identify your hardware
 
-**Hardware:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
+Disconnect power before opening the printer. Check the display and look for a separate Wi-Fi module beside the controller. A board suffix or a model filename alone won’t identify your printer generation.
 
-**Smart LCD revision:** Custom firmware is in active development. Scope and release details are TBD.
+### [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod)
 
-Start with the controller. If you still use the Toybox app, read the factory-board notes before ordering a replacement.
+**Basic LCD and a separate ESP Wi-Fi module beside the factory controller.** The Pi Zero 2 runs OctoPrint. No printer firmware changes required. The guide is preliminary. If you still use the Toybox app, test each control path separately. Do not let two hosts drive the printer at once.
 
-| Build | What changes | Status |
-| --- | --- | --- |
-| [Jailbreak mod: OctoPrint on a Raspberry Pi](Toybox-Alpha-Jail-Break-Mod) | A Pi Zero 2 runs OctoPrint alongside the original electronics. | Preliminary |
-| [SKR Pico + Klipper](firmware%E2%80%90guides) | A replacement controller runs the printer with a Pi Zero 2 host. | Tested on the original build |
+The original build used a VET6 board. With that display and ESP layout, the mod is expected to work on both GD32F303VET6 and STM32F303VET6. Testing on both chips has not been confirmed.
+
+### [02 / Klipper](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md)
+
+**Replacement controller.** The original build ran Klipper on an SKR Pico with a Pi Zero 2 host. Check the [board and firmware notes](firmware%E2%80%90guides#replacement-board-skr-pico) before using the sample configuration.
+
+### [03 / Smart LCD firmware](firmware%E2%80%90guides)
+
+Custom firmware is in active development. Scope and release details are TBD. The Jailbreak guide does not establish compatibility with this layout.
+
+### [04 / Printable hardware](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md)
+
+Check the mounting holes, connector clearance and insert style. A bracket that fits does not prove that the wiring or firmware matches.
+
+**Different layout?** [Open an issue](https://github.com/ProtoModder/ToyBox-Riot/issues) with the board markings, display type and location of any separate Wi-Fi module. Cover serial numbers and remove network details from photos.
 
 ## At the bench
 

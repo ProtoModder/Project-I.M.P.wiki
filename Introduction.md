@@ -2,7 +2,7 @@
 
 # Before you start
 
-The first question is whether you still want the factory controls. **Keep the original electronics** if you want to try local slicing without committing to a controller swap. The [OctoPrint build](Toybox-Alpha-Jail-Break-Mod) is still a work in progress. If you want Klipper and can set the stock parts aside, read the [SKR Pico notes](firmware%E2%80%90guides).
+The first question is whether you still want the factory controls. **Keep the original electronics** if you want to try local slicing without committing to a controller swap. The [OctoPrint build](Toybox-Alpha-Jail-Break-Mod) is still a work in progress. If your printer has a [smart LCD](firmware%E2%80%90guides), check its firmware status first. For a controller swap, read the [SKR Pico notes](firmware%E2%80%90guides#replacement-board-skr-pico).
 
 ## Identify your printer
 

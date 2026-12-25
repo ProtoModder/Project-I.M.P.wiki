@@ -2,63 +2,46 @@
 
 # Hardware modifications
 
-See the [parts catalog](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) for the printable mounts and adapter photos.
+`04 / Printable hardware` · The [parts catalog](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) has the 3MF files and photos of the installed adapters. **Check the mounting holes, fasteners and connector clearance before printing.** Physical fit does not establish wiring or firmware compatibility.
 
-## Current Modifications
+Disconnect power before opening the printer. Photograph the connectors and keep the original parts. [Before you start](Introduction) covers what to save.
 
-### BTT SKR Pico and Pi Zero 2 Deployment
+## Current modifications
 
-- Replaced the stock controller with a **BTT SKR Pico** and paired it with a **Pi Zero 2**.
-- Benefits:
-  - 🚀 Faster processing for advanced firmware like Klipper.
-  - 🌐 Enhanced connectivity options.
+### BTT SKR Pico and Pi Zero 2 deployment
 
-### UART Configuration
+The [Klipper build](firmware%E2%80%90guides#replacement-board-skr-pico) replaced the factory controller with an SKR Pico and used a Pi Zero 2 as the host. The [Jailbreak build](Toybox-Alpha-Jail-Break-Mod) keeps the original controller. Both use a Pi, but the controller mounts and connections differ.
 
-- Configured the **Pi Zero 2 UART** for seamless communication with the SKR Pico.
+### UART configuration
 
-### 3D-Printed Adapters
+The Pi Zero 2 communicated with the SKR Pico over UART. The [sample configuration](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Klipper%20Config/printer.cfg) uses `/dev/ttyAMA0`. That is separate from the USB data connection in the Jailbreak mod.
 
-- Designed custom adapter boards for mounting the SKR Pico and Pi Zero 2 securely.
-- Download the models from the [repository](https://github.com/ProtoModder/ToyBox-Riot).
+### 3D-printed adapters
 
----
+Use the Pi Zero mount for the host and match the controller mount to your board. Choose the heat-set version only if you plan to use inserts. Check the [project files](https://github.com/ProtoModder/ToyBox-Riot) against the hardware on your bench.
 
-## Mechanical Upgrades
+## Mechanical upgrades
 
-### Improved Print Cooling
+### Improved print cooling
 
-- Upgraded the cooling fan for better performance with high-flow nozzles.
-- Tested for improved consistency in filament extrusion.
+The builder upgraded the cooling fan for use with high-flow nozzles. The builder checked for consistent extrusion. The notes don’t give a measured flow rate.
 
-### Gantry Reinforcement
+### Gantry reinforcement
 
-- Reinforced the frame for increased rigidity during high-speed printing.
-- Results:
-  - Reduced vibrations.
-  - Enhanced dimensional accuracy.
+The build notes report less vibration and improved dimensional accuracy after reinforcing the frame. They do not give a before-and-after measurement.
 
-### Heated Bed Prototyping
+### Heated bed prototyping
 
-- Experimenting with compact heated bed solutions:
-  - **Silicone heater pad** with thermal insulation.
-  - Compact power solutions to avoid overloading stock components.
+The heated bed experiments include a silicone heater pad with insulation. Power requirements are still under evaluation. Don’t assume the stock supply or wiring can handle the added load.
 
----
+## Planned hardware upgrades
 
-## Planned Hardware Upgrades
+- **Z-axis belt drive:** investigate replacing the lead screw with a belt drive for faster layer changes.
+- **High-temperature extrusion:** evaluate a hotend for materials such as ABS and nylon.
+- **Enclosure:** explore a modular enclosure with lighting and airflow control.
 
-- **Z-Axis Belt Drive System**
-    - Replace the screw-driven Z-axis with a belt-driven system for faster layer changes.
-- **High-Temperature Extrusion System**
-    - Upgrade the hotend for compatibility with materials like ABS and Nylon.
-- **Integrated Enclosure**
-    - Design a modular enclosure with built-in lighting and airflow control.
+## Contribute your mods
 
----
+[Report a fit issue](https://github.com/ProtoModder/ToyBox-Riot/issues) or [contribute measurements](https://github.com/ProtoModder/ToyBox-Riot/blob/main/CONTRIBUTING.md). Include the part filename and the measured difference in millimetres.
 
-## Contribute Your Mods
-
-[Report a fit issue](https://github.com/ProtoModder/ToyBox-Riot/issues) or [contribute measurements](https://github.com/ProtoModder/ToyBox-Riot/blob/main/CONTRIBUTING.md).
-
----
+[Return to the field manual](Home) · [Build log](Completed%E2%80%90Task)
