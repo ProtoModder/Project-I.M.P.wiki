@@ -10,7 +10,7 @@
 
 Disconnect power before opening the printer. Look for a basic ("dumb") LCD and a **separate ESP Wi-Fi module beside the factory controller**. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work for this mod. Testing on both chips has not been confirmed.
 
-The printer generation is unconfirmed. A V1 label or a chip suffix alone is not enough. If you have a [smart LCD](firmware%E2%80%90guides) or can’t identify the ESP module, stop here and [check the layout](Home). This guide does not establish compatibility with other layouts.
+The printer generation is unconfirmed. A V1 label or chip suffix alone is insufficient. If the ESP32 is on the touchscreen board and the motion controller is an HC32F460, stop here and see [03 / Alpha Link](firmware%E2%80%90guides#alpha-link). If you can’t locate the module, [check the layout](Home) before proceeding.
 
 ## What you’ll need
 

@@ -2,7 +2,11 @@
 
 # Build log
 
-The original Alpha build used a BIGTREETECH SKR Pico and a Pi Zero 2. These notes record that machine, not a guarantee for every board revision.
+These records cover two separate Toybox Alpha configurations. Identify the [controller and display layout](Home) before comparing test results.
+
+## Alpha Link on the ESP32 touchscreen
+
+The [Alpha Link test unit](firmware%E2%80%90guides#alpha-link) kept its HC32F460 motion controller. Twelve [experimental versions](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md) document touch input, local file transfers, SD storage and live telemetry. Version 0.8.2 produced a partial physical print. Pause and resume worked, and the operator canceled at 5%. The [shutdown warning](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md) remains open. The software is not ready for use and has no public loader.
 
 ## BTT SKR Pico and Pi Zero 2 deployment
 

@@ -2,7 +2,11 @@
 
 # Before you start
 
-The first question is whether you still want the factory controls. **Keep the original electronics** if you want to try local slicing without committing to a controller swap. The [OctoPrint build](Toybox-Alpha-Jail-Break-Mod) is still a work in progress. If your printer has a [smart LCD](firmware%E2%80%90guides), check its firmware status first. For a controller swap, read the [SKR Pico notes](firmware%E2%80%90guides#replacement-board-skr-pico).
+Start by locating the ESP module on your printer.
+
+- **On the touchscreen board, with a separate HC32F460 motion controller** — read the [Alpha Link hardware guide](firmware%E2%80%90guides#alpha-link). This firmware is experimental and has no public loader.
+- **Beside the factory controller, with a basic LCD** — the [Jailbreak project](Toybox-Alpha-Jail-Break-Mod) explores local slicing through OctoPrint while keeping the original electronics.
+- **Replacing the motion controller** — review the [SKR Pico notes](firmware%E2%80%90guides#replacement-board-skr-pico).
 
 ## Identify your printer
 

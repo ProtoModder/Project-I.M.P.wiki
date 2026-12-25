@@ -4,7 +4,11 @@
 
 ## Can I keep using the Toybox app?
 
-That's the goal of the [factory-board modification](Toybox-Alpha-Jail-Break-Mod). Treat that route as experimental. The SKR Pico conversion replaces the factory controller; plan on using Klipper instead of the Toybox ecosystem.
+The [Jailbreak project](Toybox-Alpha-Jail-Break-Mod) aims to keep the factory controls. Switching between hosts still needs testing. The SKR Pico conversion uses Klipper. [Alpha Link](firmware%E2%80%90guides#alpha-link) replaces the ESP32 display application, and its local workflow has no verified Toybox app integration.
+
+## Is Alpha Link available to install?
+
+**No.** The [Alpha Link archive](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md) documents 12 experimental versions built and compiled with AI assistance. There is no public loader. The supervised test ended with an [unresolved heater shutdown warning](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md). The [factory files](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/README.md) contain extracted ESP32 applications and a controller settings report. They cannot restore the entire printer.
 
 ## Which hardware has run Klipper?
 

@@ -16,9 +16,14 @@ The original build used a VET6 board. With that display and ESP layout, the mod 
 
 **Replacement controller.** The original build ran Klipper on an SKR Pico with a Pi Zero 2 host. Check the [board and firmware notes](firmware%E2%80%90guides#replacement-board-skr-pico) before using the sample configuration.
 
-### [03 / Smart LCD firmware](firmware%E2%80%90guides)
+<a name="03--smart-lcd-firmware"></a>
+<a name="alpha-link"></a>
 
-Custom firmware is in active development. Scope and release details are TBD. The Jailbreak guide does not establish compatibility with this layout.
+### [03 / Alpha Link](firmware%E2%80%90guides#alpha-link)
+
+**ESP32 touchscreen and separate HC32F460 motion controller.** The ESP32 module sits on the display board. Alpha Link replaces the application on that board and keeps the factory motion firmware. The [12-version archive](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md) documents the research.
+
+**Not ready for use.** Alpha Link was built and compiled with AI assistance. There is no public loader. The [heater shutdown warning](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md) remains unresolved.
 
 ### [04 / Printable hardware](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md)
 

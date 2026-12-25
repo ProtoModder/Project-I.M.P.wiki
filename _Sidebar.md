@@ -6,7 +6,7 @@
 
 - [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod)
 - [02 / Klipper](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md)
-- [03 / Smart LCD firmware](firmware%E2%80%90guides)
+- [03 / Alpha Link](firmware%E2%80%90guides#alpha-link)
 - [04 / Printable hardware](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md)
 
 **At the bench**

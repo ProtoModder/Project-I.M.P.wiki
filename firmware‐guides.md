@@ -2,11 +2,32 @@
 
 # Firmware and controller choices
 
-## 03 / Smart LCD firmware
+<a name="03--smart-lcd-firmware"></a>
+<a name="alpha-link"></a>
 
-**In development.** Scope and release details are TBD. There is no image to install from this guide. The smart LCD project is separate from the SKR Pico conversion and the Marlin reference files.
+## 03 / Alpha Link
 
-Keeping a basic LCD and a separate ESP Wi-Fi module beside the factory controller? See [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod). That mod runs OctoPrint on a Raspberry Pi without changing the printer firmware. It does not establish support for a smart LCD.
+> **Research only.** Alpha Link was built and compiled with AI assistance. There is no public loader. It is not ready for use.
+
+### Identify the hardware
+
+On the tested Toybox Alpha, the **ESP32 module sits on the touchscreen board**. Check for the display PCB marking `C-00072-X-X-15`, an ESP32-WROOM-32-series module and a separate **HC32F460** motion controller. The model name alone cannot establish compatibility.
+
+| What you see | Project | What changes |
+|---|---|---|
+| ESP32 on the touchscreen board, separate HC32F460 | [Alpha Link](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md) | The ESP32 runs experimental display firmware. The HC32F460 keeps its factory firmware. |
+| Basic LCD and a separate ESP Wi-Fi module beside the controller | [Jailbreak](Toybox-Alpha-Jail-Break-Mod) | A Raspberry Pi runs OctoPrint with the factory electronics. |
+| SKR Pico in place of the factory controller | [Klipper](#replacement-board-skr-pico) | A replacement motion board works with a Pi host. |
+
+### What the team verified
+
+The [12 versions](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md#version-archive) trace the work from a local handshake through touch calibration, browser Wi-Fi setup, direct file uploads, SD storage and controller telemetry. Uploads stored files. Starting the single reviewed cube required a separate action on the touchscreen.
+
+During the [0.8.2 trial](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.8.2/README.md), the operator confirmed physical printing, paused, resumed and canceled at 5%. The heater target returned to zero and the measured temperature fell. The software could not confirm shutdown at the time of cancellation. [Read the incident timeline](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md).
+
+### What the factory files contain
+
+The [factory resources](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/README.md) include three extracted ESP32 applications and a runtime settings report from the HC32F460. These files cannot restore an entire printer. The archive contains no HC32F460 firmware image and no Alpha Link installer.
 
 ## Replacement board: SKR Pico
 

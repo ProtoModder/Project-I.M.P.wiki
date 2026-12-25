@@ -6,6 +6,10 @@ The items below are plans, not released features. See the [build log](Completed%
 
 ## In Progress
 
+- **[Alpha Link · ESP32 touchscreen](firmware%E2%80%90guides#alpha-link)**
+    - Investigate the unconfirmed heater shutdown after the [partial cube test](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md). Check the timing of the acknowledgement, heater target and drive reading.
+    - Verify a clean cancellation and cooldown before assessing a complete supervised print and part quality.
+
 - **Toybox Alpha Jailbreak Mod**
     - Finalize hardware and software integration for the Pi Zero 2.
     - Document detailed installation steps and configuration options.
