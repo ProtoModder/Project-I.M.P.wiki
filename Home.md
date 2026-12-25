@@ -2,7 +2,9 @@
 
 **Toybox Alpha** · [Files](https://github.com/ProtoModder/ToyBox-Riot) · [Printable parts](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) · [Report a problem](https://github.com/ProtoModder/ToyBox-Riot/issues)
 
-**OctoPrint piggyback:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
+**Jailbreak mod (OctoPrint piggyback):** OctoPrint runs on a Raspberry Pi. No printer firmware changes or flashing are required.
+
+**Hardware:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
 
 **Smart LCD revision:** Custom firmware is in active development. Scope and release details are TBD.
 
@@ -10,7 +12,7 @@ Start with the controller. If you still use the Toybox app, read the factory-boa
 
 | Build | What changes | Status |
 | --- | --- | --- |
-| [Factory controller + OctoPrint](Toybox-Alpha-Jail-Break-Mod) | A Pi Zero 2 runs OctoPrint alongside the original electronics. | Preliminary |
+| [Jailbreak mod: OctoPrint on a Raspberry Pi](Toybox-Alpha-Jail-Break-Mod) | A Pi Zero 2 runs OctoPrint alongside the original electronics. | Preliminary |
 | [SKR Pico + Klipper](firmware%E2%80%90guides) | A replacement controller runs the printer with a Pi Zero 2 host. | Tested on the original build |
 
 ## At the bench

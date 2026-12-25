@@ -1,8 +1,10 @@
 **[ToyBox-Riot](Home)**  /  Alpha  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
-# Factory controller + OctoPrint
+# Jailbreak mod: OctoPrint on a Raspberry Pi
 
-**OctoPrint piggyback:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
+**Jailbreak mod (OctoPrint piggyback):** OctoPrint runs on a Raspberry Pi. No printer firmware changes or flashing are required.
+
+**Hardware:** Look for a basic (“dumb”) LCD and a separate ESP Wi-Fi module beside the factory controller. The original build used a VET6 board. With that layout, both GD32F303VET6 and STM32F303VET6 are expected to work, but testing on both chips has not been confirmed.
 
 The printer generation is unconfirmed. Do not rely on a V1 label or the chip marking alone. If you have a smart LCD, this guide does not establish compatibility. Check the board pinout before wiring.
 
@@ -66,7 +68,7 @@ The original parts list mentions USB-C. A bare Pi Zero 2 W has a micro-USB data 
 
 ### 2. OctoPrint Setup
 
-1. Flash **OctoPrint** onto a microSD card.
+1. Write the OctoPi image to the Raspberry Pi’s microSD card. This installs OctoPrint on the Pi, not on the printer.
 2. Configure the software for the **Toybox Alpha** via USB.
 
 ---
