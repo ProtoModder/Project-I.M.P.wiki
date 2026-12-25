@@ -6,6 +6,8 @@
 
 Disconnect power before opening the printer. Check the display and look for a separate Wi-Fi module beside the controller. A board suffix or a model filename alone won’t identify your printer generation.
 
+**Raspberry Pi supplied with the printer?** [Read the original Pi software notes](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20Raspberry%20Pi/README.md). The export identifies independent motion and LCD connections. See the [Alpha Link cancellation comparison](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/cancel-review.md) for what can be learned from the older sender.
+
 **Separate radio and microSD board?** [Compare tuorum’s controller and ESP12F photographs](Tuorum-hardware-reference) before choosing a project. The guide distinguishes original hardware from the Robin Nano repair.
 
 ### [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod)

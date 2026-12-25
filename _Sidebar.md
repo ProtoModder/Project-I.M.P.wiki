@@ -4,6 +4,7 @@
 
 [Field manual](Home) · [Before you start](Introduction)
 
+- [Original Raspberry Pi host](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20Raspberry%20Pi/README.md)
 - [Board photos and ESP12F research](Tuorum-hardware-reference)
 - [01 / Jailbreak](Toybox-Alpha-Jail-Break-Mod)
 - [02 / Klipper](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md)
