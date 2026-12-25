@@ -1,67 +1,23 @@
-## ⚙️ **Firmware Guides**
+**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
 
-This page provides detailed instructions for setting up, configuring, and optimizing firmware for the Toybox Alpha V1 as part of **Project: I.M.P**. Klipper has been tested successfully, while Marlin is currently untested.
+# Firmware and controller choices
 
----
+## Replacement board: SKR Pico
 
-## 🚀 **Klipper Firmware Setup**
-*Successfully tested with SKR Pico and Pi Zero 2.*
+The original Alpha V1 build used Klipper on a BIGTREETECH SKR Pico V1.0 with a Raspberry Pi Zero 2 host. See the [build log](Completed%E2%80%90Task) and [software notes](https://github.com/ProtoModder/Project-I.M.P/blob/main/Software/readme.md) before using the sample.
 
-### 🔧 **Steps to Install Klipper**
-1. 🖥️ **Install Klipper** on the **Pi Zero 2**:
-   - Follow the official [Klipper installation guide](https://www.klipper3d.org/Installation.html).
-   - Ensure connectivity with the SKR Pico via UART.
+1. Review [Klipper installation](https://www.klipper3d.org/Installation.html) and the [board documentation](https://github.com/bigtreetech/SKR-Pico). Match the firmware build to your board and intended transport.
+2. The build log records UART and the sample uses `/dev/ttyAMA0`. Its USB header is generic. USB flashing does not select the runtime transport.
+3. Supply `mainsail.cfg` and `macros.cfg` on your host. Verify the actual stepper, heater, sensor and endstop pins. Do not copy PID values blindly.
+4. Follow the [Klipper checks](https://www.klipper3d.org/Config_checks.html) before homing or heating. Stop if a sensor or switch behaves unexpectedly.
 
-2. 🔌 **Flash the SKR Pico**:
-   - Download the precompiled firmware binary from the [Klipper repository](https://github.com/bigtreetech/SKR-Pico/blob/master/Klipper/README.md).
-   - Flash the firmware to the SKR Pico using a USB connection.
+## Factory board: research only
 
-3. 🛠️ **Edit `printer.cfg`**:
-   - Use the provided `printer.cfg` file from the [repository](https://github.com/ProtoModder/Project-I.M.P) as a starting point.
-   - Configure settings for:
-     - Stepper motor pins.
-     - Endstops.
-     - PID tuning values.
+Marlin and stock-board Klipper are not verified installations. An MKS Robin Nano v1.1 has been suggested as a reference, not a confirmed match. Check the actual board, microcontroller and display. Do not flash a reference image as a substitute for identification and a recovery plan.
 
-4. ✅ **Test and Calibrate**:
-   - Run `G28` to home the axes and verify movement.
-   - Use Klipper’s calibration tools to fine-tune parameters.
-
----
-
-## ⚙️ **Marlin Firmware Setup**
-*Note: Marlin firmware is currently untested on the Toybox Alpha V1. Based on initial research, the printer likely uses the MKS Robin Nano v1.1 board. Users will also require the [MKS TFT repository](https://github.com/makerbase-mks).*
-
-### 🔧 **Steps to Set Up Marlin**
-1. 📥 **Download Marlin Firmware**:
-   - Clone the latest Marlin repository:  
-     ```bash
-     git clone https://github.com/MarlinFirmware/Marlin.git
-     ```
-
-2. 🛠️ **Configuration Files**:
-   - Set up the `Configuration.h` and `Configuration_adv.h` files with parameters suited to the MKS Robin Nano v1.1.  
-
-3. 🔌 **Flash Firmware**:
-   - Use the appropriate tools to compile and flash the firmware to the board.
-
-4. 🧪 **Test**:
-   - Perform initial tests for movement and functionality.
----
-## **Resources**
-
-Here are the repositories being used for this project:
+## Reference repositories
 
 - [MKS-Robin-Nano-V1.X](https://github.com/ProtoModder/MKS-Robin-Nano-V1.X): For Marlin firmware on the stock board.
 - [MKS-TFT24-Firmware](https://github.com/ProtoModder/MKS-TFT24-Firmware): For the OEM screen firmware.
 - [MKS-TFT-Hardware](https://github.com/ProtoModder/MKS-TFT-Hardware): Related to the TFT hardware.
 - [MKS-TFT](https://github.com/ProtoModder/MKS-TFT): General repository for MKS TFT resources.
----
-
----
-
-## 🔄 **Future Exploration**
-- Validate Marlin firmware on the MKS Robin Nano v1.1.
-- Test compatibility with the MKS TFT interface.
-
----

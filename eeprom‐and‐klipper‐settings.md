@@ -1,13 +1,14 @@
+**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
 
-# 🧠 **EEPROM Settings for Toybox Alpha with Klipper Equivalents**
+# EEPROM and Klipper reference
 
-This page documents the EEPROM settings found on the Toybox Alpha V1 and provides Klipper equivalents where applicable. These parameters are crucial for configuring motion, temperature, and extrusion, ensuring optimal print quality.
+Use the Alpha V1 values below for comparison. Check your machine before applying a Klipper equivalent.
 
 The information was sourced from [Tuorum's repository](https://github.com/tuorum/Toybox-3D-Printer-Info) and enriched with additional insights.
 
 ---
 
-## 🔧 **Motion Configuration**
+## Motion Configuration
 
 | **Axis**          | **Steps/mm (EEPROM)** | **Rotation Distance (Klipper)** | **Max Feedrate (mm/s)** | **Acceleration (mm/s²)** | **Jerk (mm/s)**  |
 |--------------------|-----------------------|----------------------------------|--------------------------|---------------------------|------------------|
@@ -23,7 +24,7 @@ Rotation Distance = (Pulley Circumference / Steps per Revolution) * Microsteppin
 
 ---
 
-## 🔥 **Temperature and Retraction Settings**
+## Temperature and Retraction Settings
 
 | **Parameter**               | **EEPROM Value**     | **Klipper Equivalent**          | **Description**                                                     |
 |-----------------------------|----------------------|----------------------------------|---------------------------------------------------------------------|
@@ -36,7 +37,7 @@ Rotation Distance = (Pulley Circumference / Steps per Revolution) * Microsteppin
 
 ---
 
-## 🛏️ **Printer Dimensions and Limits**
+## Printer Dimensions and Limits
 
 | **Dimension**   | **EEPROM Min (mm)** | **EEPROM Max (mm)** | **Klipper Max Position**       | **Size (mm)**  |
 |------------------|---------------------|---------------------|---------------------------------|----------------|
@@ -48,7 +49,7 @@ Rotation Distance = (Pulley Circumference / Steps per Revolution) * Microsteppin
 
 ---
 
-## 🧩 **Additional Notes**
+## Additional Notes
 
 - **Steps/mm to Rotation Distance Conversion**: Klipper requires rotation distance instead of steps/mm. Use the formula:
   ```math
@@ -66,7 +67,8 @@ Rotation Distance = (Pulley Circumference / Steps per Revolution) * Microsteppin
 
 ---
 
-## 📚 **References**
+## References
+
 - [Tuorum's Repository](https://github.com/tuorum/Toybox-3D-Printer-Info)
 - [RepRap G-code Wiki](https://reprap.org/wiki/G-code)
 - [Klipper Documentation](https://www.klipper3d.org/)

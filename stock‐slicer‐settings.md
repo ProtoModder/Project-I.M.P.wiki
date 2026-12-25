@@ -1,8 +1,10 @@
-# 🛠️ **Stock Slicer Settings for Toybox Alpha**
+**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
 
-This page documents the stock slicing parameters for the Toybox Alpha V1, as extracted from G-code logs. These settings are part of the default configuration used in the Toybox Labs ecosystem, retrieved via the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info). 
+# Stock slicer settings
 
-## 📋 **General Print Settings**
+This page documents the stock slicing parameters for the Toybox Alpha V1, as extracted from G-code logs. These settings are part of the default configuration used in the Toybox Labs ecosystem, retrieved via the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info).
+
+## General Print Settings
 
 | Parameter                  | Value                |
 |----------------------------|----------------------|
@@ -15,7 +17,7 @@ This page documents the stock slicing parameters for the Toybox Alpha V1, as ext
 
 ---
 
-## 🔧 **Speeds and Retraction**
+## Speeds and Retraction
 
 | Parameter                      | Value                |
 |--------------------------------|----------------------|
@@ -35,7 +37,7 @@ This page documents the stock slicing parameters for the Toybox Alpha V1, as ext
 
 ---
 
-## 🌡️ **Temperature and Cooling**
+## Temperature and Cooling
 
 | Parameter                      | Value                |
 |--------------------------------|----------------------|
@@ -49,7 +51,7 @@ This page documents the stock slicing parameters for the Toybox Alpha V1, as ext
 
 ---
 
-## 🏗️ **Infill and Support**
+## Infill and Support
 
 | Parameter                      | Value                |
 |--------------------------------|----------------------|
@@ -65,7 +67,7 @@ This page documents the stock slicing parameters for the Toybox Alpha V1, as ext
 
 ---
 
-## 📐 **Perimeters and Skirts**
+## Perimeters and Skirts
 
 | Parameter                      | Value                |
 |--------------------------------|----------------------|
@@ -78,12 +80,14 @@ This page documents the stock slicing parameters for the Toybox Alpha V1, as ext
 
 ---
 
-## 🔍 **Additional Notes**
+## Additional Notes
+
 - These settings are designed for simplicity and compatibility with the Toybox Labs ecosystem.
 - **Important**: Modifications to the printer firmware or hardware will remove compatibility with these settings.
 - The data was extracted from the repository by [Tuorum](https://github.com/tuorum/Toybox-3D-Printer-Info).
 
 ---
 
-## 💡 **Attribution**
+## Attribution
+
 The information on this page was retrieved and analyzed from the [Toybox-3D-Printer-Info repository](https://github.com/tuorum/Toybox-3D-Printer-Info), maintained by [Tuorum](https://github.com/tuorum). Special thanks for their valuable contributions to the Toybox 3D printer community!
