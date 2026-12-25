@@ -1,4 +1,4 @@
-**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
+**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Roadmap
 
@@ -112,4 +112,4 @@ The items below are plans, not released features. See the [build log](Completed%
 
 ---
 
-[Suggest a test or share results](https://github.com/ProtoModder/Project-I.M.P/issues).
+[Suggest a test or share results](https://github.com/ProtoModder/ToyBox-Riot/issues).

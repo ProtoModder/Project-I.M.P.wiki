@@ -1,6 +1,8 @@
-# Toybox Riot Mod / Field manual
+# ToyBox-Riot / Field manual
 
-**Toybox Alpha V1** · [Files](https://github.com/ProtoModder/Project-I.M.P) · [Printable parts](https://github.com/ProtoModder/Project-I.M.P/blob/main/3D%20Models/README.md) · [Report a problem](https://github.com/ProtoModder/Project-I.M.P/issues)
+**Toybox Alpha V1** · [Files](https://github.com/ProtoModder/ToyBox-Riot) · [Printable parts](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) · [Report a problem](https://github.com/ProtoModder/ToyBox-Riot/issues)
+
+These guides cover the Alpha V1. Custom firmware for a specific hardware revision is in development, not available to flash.
 
 Start with the controller. If you still use the Toybox app, read the factory-board notes before ordering a replacement.
 
@@ -18,6 +20,6 @@ Start with the controller. If you still use the Toybox app, read the factory-boa
 
 ## Project notes
 
-[Build log](Completed%E2%80%90Task) · [Roadmap](to%E2%80%90do%E2%80%90list) · [Contribute a test result](https://github.com/ProtoModder/Project-I.M.P/blob/main/CONTRIBUTING.md)
+[Build log](Completed%E2%80%90Task) · [Roadmap](to%E2%80%90do%E2%80%90list) · [Contribute a test result](https://github.com/ProtoModder/ToyBox-Riot/blob/main/CONTRIBUTING.md)
 
 An independent ProtoModder project. Not affiliated with Toybox Labs.

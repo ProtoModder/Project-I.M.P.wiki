@@ -1,10 +1,10 @@
-**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
+**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Firmware and controller choices
 
 ## Replacement board: SKR Pico
 
-The original Alpha V1 build used Klipper on a BIGTREETECH SKR Pico V1.0 with a Raspberry Pi Zero 2 host. See the [build log](Completed%E2%80%90Task) and [software notes](https://github.com/ProtoModder/Project-I.M.P/blob/main/Software/readme.md) before using the sample.
+The original Alpha V1 build used Klipper on a BIGTREETECH SKR Pico V1.0 with a Raspberry Pi Zero 2 host. See the [build log](Completed%E2%80%90Task) and [software notes](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md) before using the sample.
 
 1. Review [Klipper installation](https://www.klipper3d.org/Installation.html) and the [board documentation](https://github.com/bigtreetech/SKR-Pico). Match the firmware build to your board and intended transport.
 2. The build log records UART and the sample uses `/dev/ttyAMA0`. Its USB header is generic. USB flashing does not select the runtime transport.

@@ -1,4 +1,4 @@
-**Toybox Riot Mod**
+**ToyBox-Riot**
 
 - [Field manual](Home)
 - [Before you start](Introduction)
@@ -11,4 +11,4 @@
 - [Build log](Completed%E2%80%90Task)
 - [Roadmap](to%E2%80%90do%E2%80%90list)
 
-[Parts](https://github.com/ProtoModder/Project-I.M.P/blob/main/3D%20Models/README.md) · [Software](https://github.com/ProtoModder/Project-I.M.P/blob/main/Software/readme.md)
+[Parts](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) · [Software](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md)

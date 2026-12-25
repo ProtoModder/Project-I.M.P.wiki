@@ -1,8 +1,8 @@
-**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
+**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Hardware modifications
 
-See the [parts catalog](https://github.com/ProtoModder/Project-I.M.P/blob/main/3D%20Models/README.md) for the printable mounts and adapter photos.
+See the [parts catalog](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) for the printable mounts and adapter photos.
 
 ## Current Modifications
 
@@ -20,7 +20,7 @@ See the [parts catalog](https://github.com/ProtoModder/Project-I.M.P/blob/main/3
 ### 3D-Printed Adapters
 
 - Designed custom adapter boards for mounting the SKR Pico and Pi Zero 2 securely.
-- Download the models from the [repository](https://github.com/ProtoModder/Project-I.M.P).
+- Download the models from the [repository](https://github.com/ProtoModder/ToyBox-Riot).
 
 ---
 
@@ -59,6 +59,6 @@ See the [parts catalog](https://github.com/ProtoModder/Project-I.M.P/blob/main/3
 
 ## Contribute Your Mods
 
-[Report a fit issue](https://github.com/ProtoModder/Project-I.M.P/issues) or [contribute measurements](https://github.com/ProtoModder/Project-I.M.P/blob/main/CONTRIBUTING.md).
+[Report a fit issue](https://github.com/ProtoModder/ToyBox-Riot/issues) or [contribute measurements](https://github.com/ProtoModder/ToyBox-Riot/blob/main/CONTRIBUTING.md).
 
 ---

@@ -1,10 +1,10 @@
-**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
+**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Factory controller + OctoPrint
 
 > **Preliminary build.** The goal is to keep the factory controls while adding local G-code from OrcaSlicer through OctoPrint. Switching between the two paths still needs testing. Do not let two hosts drive the printer at once.
 
-The original parts list mentions USB-C. A bare Pi Zero 2 W has a micro-USB data port. Verify the actual adapter chain and USB host mode before buying parts. Check connector orientation, supply voltage and available current before connecting the Pi. Disconnect power before wiring. See the [adapter catalog](https://github.com/ProtoModder/Project-I.M.P/blob/main/3D%20Models/README.md).
+The original parts list mentions USB-C. A bare Pi Zero 2 W has a micro-USB data port. Verify the actual adapter chain and USB host mode before buying parts. Check connector orientation, supply voltage and available current before connecting the Pi. Disconnect power before wiring. See the [adapter catalog](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md).
 
 ## What You’ll Need
 
@@ -87,7 +87,7 @@ Test each control path separately. Record whether the factory controls still wor
 
 ## Support & Community
 
-[Share a build report](https://github.com/ProtoModder/Project-I.M.P/issues) with your board revision and the steps you tested.
+[Share a build report](https://github.com/ProtoModder/ToyBox-Riot/issues) with your board revision and the steps you tested.
 
 ---
 

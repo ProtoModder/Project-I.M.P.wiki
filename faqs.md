@@ -1,4 +1,4 @@
-**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
+**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Frequently asked questions
 
@@ -8,7 +8,7 @@ That's the goal of the [factory-board modification](Toybox-Alpha-Jail-Break-Mod)
 
 ## Which hardware has run Klipper?
 
-The project tested a Pi Zero 2 and SKR Pico communicating over UART. The [sample configuration](https://github.com/ProtoModder/Project-I.M.P/blob/main/Software/readme.md) needs host files and a transport check. It does not establish support for the factory board. The Marlin notes describe a different test on a GD32F303VET6. Check your chip marking before comparing boards.
+The project tested a Pi Zero 2 and SKR Pico communicating over UART. The [sample configuration](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/readme.md) needs host files and a transport check. It does not establish support for the factory board. The Marlin notes describe a different test on a GD32F303VET6. Check your chip marking before comparing boards.
 
 ## Can I undo the conversion?
 
@@ -24,4 +24,4 @@ No. Expect to identify connectors, check wiring and troubleshoot a printer. Read
 
 ## Where can I get help?
 
-[Open an issue](https://github.com/ProtoModder/Project-I.M.P/issues) with your board revision, build route and symptoms. Follow the [reporting guide](https://github.com/ProtoModder/Project-I.M.P/blob/main/CONTRIBUTING.md). Toybox Riot Mod is independent of Toybox Labs.
+[Open an issue](https://github.com/ProtoModder/ToyBox-Riot/issues) with your board revision, build route and symptoms. Follow the [reporting guide](https://github.com/ProtoModder/ToyBox-Riot/blob/main/CONTRIBUTING.md). ToyBox-Riot is independent of Toybox Labs.

@@ -1,4 +1,4 @@
-**[Toybox Riot Mod](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/Project-I.M.P)
+**[ToyBox-Riot](Home)**  /  Alpha V1  /  [ProtoModder](https://github.com/ProtoModder/ToyBox-Riot)
 
 # Before you start
 
@@ -11,6 +11,6 @@ These notes cover the Alpha V1. The V2 shares mechanical features, but verify mo
 1. Photograph the original assembly, label cables and record the board revision. Disconnect power before opening the printer.
 2. Save your settings and a known-good print for comparison. See the [stock slicer reference](stock%E2%80%90slicer%E2%80%90settings).
 3. Keep the original boards and fasteners together. Don't rely on a factory firmware download for recovery.
-4. Compare the [mounts and adapter photos](https://github.com/ProtoModder/Project-I.M.P/blob/main/3D%20Models/README.md) with your hardware before printing parts.
+4. Compare the [mounts and adapter photos](https://github.com/ProtoModder/ToyBox-Riot/blob/main/3D%20Models/README.md) with your hardware before printing parts.
 
 See the [build log](Completed%E2%80%90Task) for what has actually run on the bench.
