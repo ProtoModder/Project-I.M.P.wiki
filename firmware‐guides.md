@@ -31,6 +31,8 @@ In a [separate 0.8.6 test](https://github.com/ProtoModder/ToyBox-Riot/blob/main/
 
 ### OrcaSlicer and Alpha Moon
 
+**The Bridge is optional for direct SD uploads.** The Alpha Moon preset sends files straight to the ESP32 when the printer SD card is ready. The laptop review library and web dashboard still require the Bridge. [See all three upload diagrams](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/moonraker.md#how-the-transfer-path-changed).
+
 We built [a small Rust implementation of the Moonraker file API](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/moonraker.md) for the ESP32. The 0.5.0 build left about 955 KiB in its application slot. Runtime memory for Wi-Fi and the touchscreen also mattered. Version 0.6.0 handled requests on the display while the laptop stored files. Version 0.7.0 moved storage to the display’s SD card. A successful upload did not start a print.
 
 ### Bridge UI and touchscreen controls
