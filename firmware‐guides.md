@@ -21,11 +21,17 @@ On the tested Toybox Alpha, the **ESP32 module sits on the touchscreen board**. 
 
 ### What the team verified
 
-The [12 versions](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md#version-archive) trace the work from a local handshake through touch calibration, browser Wi-Fi setup, direct file uploads, SD storage and controller telemetry. Uploads stored files. Starting the single reviewed cube required a separate action on the touchscreen.
+The [20 versions](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md#version-archive) trace the work from a local handshake through touch calibration, browser Wi-Fi setup, direct file uploads, SD storage and controller telemetry. Uploads stored files. Starting the single reviewed cube required a separate action on the touchscreen.
 
 During the [0.8.2 trial](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.8.2/README.md), the operator confirmed physical printing, paused, resumed and canceled at 5%. The heater target returned to zero and the measured temperature fell. The software could not confirm shutdown at the time of cancellation. [Read the incident timeline](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md).
 
 ### What the factory files contain
+
+In a [separate 0.8.6 test](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md#follow-up-tests), the controller reported zero drive on two rechecks. Physical heater power cutoff remains unverified.
+
+### Bridge UI and touchscreen controls
+
+The [0.9.1 snapshot](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.9.1/README.md) pairs the Home all preview with the panel’s 5 mm clearance lift. See [13 Bridge UI screens](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.9.1/media/README.md) for the desktop and narrow layouts. The [macro editor](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.9.0/README.md) stores sequences for local confirmation. The separate emulators are described in [Emulator research](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/emulators.md).
 
 The [factory resources](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/README.md) include three extracted ESP32 applications and a runtime settings report from the HC32F460. These files cannot restore an entire printer. The archive contains no HC32F460 firmware image and no Alpha Link installer.
 

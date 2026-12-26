@@ -6,9 +6,17 @@
 
 The [Jailbreak project](Toybox-Alpha-Jail-Break-Mod) aims to keep the factory controls. Switching between hosts still needs testing. The SKR Pico conversion uses Klipper. [Alpha Link](firmware%E2%80%90guides#alpha-link) replaces the ESP32 display application, and its local workflow has no verified Toybox app integration.
 
+## Can I choose Toybox Cloud or a local service?
+
+Alpha Link 0.9.1 has no selector. We built a service emulator and a virtual printer for local tests. A choice between **Toybox Cloud** and **Local Service** remains subject to legal review and technical testing. See [Emulator research](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/emulators.md).
+
+## What does the Bridge show?
+
+The [13 Bridge UI screens](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.9.1/media/README.md) cover the dashboard, file library, layer viewer, macro editor, themes and diagnostics. The examples use simulated readings. Saving or syncing a macro does not execute it.
+
 ## Is Alpha Link available to install?
 
-**No.** The [Alpha Link archive](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md) documents 12 experimental versions built and compiled with AI assistance. There is no public loader. The supervised test ended with an [unresolved heater shutdown warning](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md). The [factory files](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/README.md) contain extracted ESP32 applications and a controller settings report. They cannot restore the entire printer.
+**No.** The [Alpha Link archive](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md) documents 20 experimental versions built and compiled with AI assistance. There is no public loader. The 0.8.2 test ended with an [unresolved heater shutdown warning](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md). In a [separate 0.8.6 test](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md#follow-up-tests), the controller reported zero drive on two rechecks. Physical heater power cutoff remains unverified. The [factory files](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/OEM%20Hardware%20Resource%20Repos/Toybox%20Alpha%20-%20ESP32%20and%20HC32F460/README.md) contain extracted ESP32 applications and a controller settings report. They cannot restore the entire printer.
 
 ## Which hardware has run Klipper?
 
