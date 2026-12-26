@@ -23,7 +23,7 @@ On the tested Toybox Alpha, the **ESP32 module sits on the touchscreen board**. 
 
 The [20 versions](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/README.md#version-archive) trace the work from a local handshake through touch calibration, browser Wi-Fi setup, direct file uploads, SD storage and controller telemetry. Uploads stored files. Starting the single reviewed cube required a separate action on the touchscreen.
 
-During the [0.8.2 trial](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.8.2/README.md), the operator confirmed physical printing, paused, resumed and canceled at 5%. The heater target returned to zero and the measured temperature fell. The software could not confirm shutdown at the time of cancellation. [Read the incident timeline](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md).
+During the [0.8.2 trial](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.8.2/README.md), the operator confirmed physical printing, paused, resumed and canceled at 5%. The heater target returned to zero and the measured temperature fell. The immediate drive check likely raised a false alarm. The original log did not record heater drive or confirm thermal runaway. [Read the incident timeline](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/incident.md).
 
 ### What the factory files contain
 
