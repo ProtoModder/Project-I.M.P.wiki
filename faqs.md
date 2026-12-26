@@ -10,6 +10,10 @@ The [Jailbreak project](Toybox-Alpha-Jail-Break-Mod) aims to keep the factory co
 
 Alpha Link 0.9.1 has no selector. We built a service emulator and a virtual printer for local tests. A choice between **Toybox Cloud** and **Local Service** remains subject to legal review and technical testing. See [Emulator research](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/emulators.md).
 
+## Does Alpha Link run Moonraker or Klipper?
+
+Alpha Link implements a [Moonraker-compatible file API in Rust](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/moonraker.md) on the ESP32. OrcaSlicer can use the Moonraker host type for discovery and file transfer. The factory motion firmware stays on the HC32F460. The original laptop Bridge used an OctoPrint-compatible receiver.
+
 ## What does the Bridge show?
 
 The [13 Bridge UI screens](https://github.com/ProtoModder/ToyBox-Riot/blob/main/Software/Alpha%20Link/versions/0.9.1/media/README.md) cover the dashboard, file library, layer viewer, macro editor, themes and diagnostics. The examples use simulated readings. Saving or syncing a macro does not execute it.
